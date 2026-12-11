@@ -1,112 +1,166 @@
 Ticker,Share Price,Frequency,Dividend Amount,Company,Payment Date,Ex-Dividend Date,Ticker URL
-AAON,$75.21,Unknown,0.1,"AAON, Inc. Common Stock",12/17/2026,11/25/2026,https://www.nasdaq.com/market-activity/stocks/aaon/dividend-history
-ACT,$44.18,4 (Quarterly),0.24,"Enact Holdings, Inc. Common Stock",12/17/2026,11/25/2026,https://www.nasdaq.com/market-activity/stocks/act/dividend-history
-BGC,$10.96,4 (Quarterly),0.02,"BGC Group, Inc. Class A Common Stock",12/09/2026,11/25/2026,https://www.nasdaq.com/market-activity/stocks/bgc/dividend-history
-CDW,$161.78,4 (Quarterly),0.68,CDW Corporation Common Stock,12/10/2026,11/25/2026,https://www.nasdaq.com/market-activity/stocks/cdw/dividend-history
-CHAD,$9.94,Daily,0.00614,DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock,11/27/2026,11/25/2026,https://www.nasdaq.com/market-activity/stocks/chad/dividend-history
-MKSI,$184.52,4 (Quarterly),0.25,MKS Inc. Common Stock,12/07/2026,11/25/2026,https://www.nasdaq.com/market-activity/stocks/mksi/dividend-history
-PAHC,$33.29,4 (Quarterly),0.12,Phibro Animal Health Corporation Class A Common Stock,12/16/2026,11/25/2026,https://www.nasdaq.com/market-activity/stocks/pahc/dividend-history
-PSEC,$1.27,12 (Monthly),0.035,Prospect Capital Corporation Common Stock,12/21/2026,11/25/2026,https://www.nasdaq.com/market-activity/stocks/psec/dividend-history
-SATA,$85.00,Daily,0.0571,"Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",11/27/2026,11/25/2026,https://www.nasdaq.com/market-activity/stocks/sata/dividend-history
-SATS,$86.20,Daily,0.0658,"Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",11/27/2026,11/25/2026,https://www.nasdaq.com/market-activity/stocks/sats/dividend-history
-SOLS,$60.55,4 (Quarterly),0.075,Solstice Advanced Materials Inc. Common Stock,12/10/2026,11/25/2026,https://www.nasdaq.com/market-activity/stocks/sols/dividend-history
-STRC,$93.60,Daily,0.06,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,11/27/2026,11/25/2026,https://www.nasdaq.com/market-activity/stocks/strc/dividend-history
-TMUS,$165.60,4 (Quarterly),1.17,"T-Mobile US, Inc. Common Stock",12/10/2026,11/25/2026,https://www.nasdaq.com/market-activity/stocks/tmus/dividend-history
-AIOK,$8.35,Unknown,3.5,AI OKTO CORP. Common Stock,11/25/2026,11/27/2026,https://www.nasdaq.com/market-activity/stocks/aiok/dividend-history
-CATY,$61.43,4 (Quarterly),0.38,Cathay General Bancorp Common Stock,12/07/2026,11/27/2026,https://www.nasdaq.com/market-activity/stocks/caty/dividend-history
-CHAD,$9.94,Daily,0.00614,DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock,11/30/2026,11/27/2026,https://www.nasdaq.com/market-activity/stocks/chad/dividend-history
-COLB,$28.70,4 (Quarterly),0.38,"Columbia Banking System, Inc. Common Stock",12/14/2026,11/27/2026,https://www.nasdaq.com/market-activity/stocks/colb/dividend-history
-FXNC,$28.49,4 (Quarterly),0.19,First National Corporation Common Stock,12/11/2026,11/27/2026,https://www.nasdaq.com/market-activity/stocks/fxnc/dividend-history
-HIHO,$1.43,Unknown,0.43228,Highway Holdings Limited Common Stock,11/30/2026,11/27/2026,https://www.nasdaq.com/market-activity/stocks/hiho/dividend-history
-JAKK,$33.44,4 (Quarterly),0.25,"JAKKS Pacific, Inc. Common Stock",12/28/2026,11/27/2026,https://www.nasdaq.com/market-activity/stocks/jakk/dividend-history
-MLKN,$19.82,4 (Quarterly),0.1875,"MillerKnoll, Inc. Common Stock",1/15/2027,11/27/2026,https://www.nasdaq.com/market-activity/stocks/mlkn/dividend-history
-PRDO,$27.47,4 (Quarterly),0.17,Perdoceo Education Corporation Common Stock,12/11/2026,11/27/2026,https://www.nasdaq.com/market-activity/stocks/prdo/dividend-history
-SATA,$85.00,Daily,0.0571,"Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",11/30/2026,11/27/2026,https://www.nasdaq.com/market-activity/stocks/sata/dividend-history
-SATS,$86.20,Daily,0.0658,"Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",11/30/2026,11/27/2026,https://www.nasdaq.com/market-activity/stocks/sats/dividend-history
-STRC,$93.60,Daily,0.1,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,11/30/2026,11/27/2026,https://www.nasdaq.com/market-activity/stocks/strc/dividend-history
-VINP,$8.01,4 (Quarterly),0.17,Vinci Compass Investments Ltd. Class A Common Shares,12/11/2026,11/27/2026,https://www.nasdaq.com/market-activity/stocks/vinp/dividend-history
-AGNC,$7.73,12 (Monthly),0.12,AGNC Investment Corp. Common Stock,12/09/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/agnc/dividend-history
-CCAP,$9.80,Unknown,0.03,"Crescent Capital BDC, Inc. Common stock",12/15/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/ccap/dividend-history
-CHAD,$9.94,Daily,0.0053,DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock,12/01/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/chad/dividend-history
-CSX,$49.10,4 (Quarterly),0.14,CSX Corporation Common Stock,12/15/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/csx/dividend-history
-EFSCP,$14.77,Unknown,0.3125,"Enterprise Financial Services Corporation Depositary Shares Each Representing a 1/40th Interest in a Share of 5% Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series A",12/15/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/efscp/dividend-history
-FCNCA,"$2,075.52",4 (Quarterly),2.25,"First Citizens BancShares, Inc. Class A Common Stock",12/15/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/fcnca/dividend-history
-FCNCN,$22.22,Unknown,0.414,"First Citizens BancShares, Inc. Depositary Shares, each representing a 1/40th interest in a share of 6.625% Non-Cumulative Perpetual Preferred Stock, Series E",12/15/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/fcncn/dividend-history
-FCNCO,$17.30,4 (Quarterly),0.351563,"First Citizens BancShares, Inc. 5.625% Non-Cumulative Perpetual Preferred Stock, Series C",12/15/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/fcnco/dividend-history
-FCNCP,$17.20,4 (Quarterly),0.335938,"First Citizens BancShares, Inc. Depositary Shares",12/15/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/fcncp/dividend-history
-GLIBA,$26.40,Unknown,0.375,Liberty Capital Corporation Series A GCI Group Common Stock,12/15/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/gliba/dividend-history
-GLIBK,$26.64,Unknown,0.375,Liberty Capital Corporation Series C GCI Group Common Stock,12/15/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/glibk/dividend-history
-GLNG,$39.08,4 (Quarterly),0.25,Golar Lng Ltd,12/09/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/glng/dividend-history
-HUBG,$22.66,4 (Quarterly),0.125,"Hub Group, Inc. Class A Common Stock",12/09/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/hubg/dividend-history
-KFFB,$5.60,4 (Quarterly),0.05,Kentucky First Federal Bancorp Common Stock,12/21/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/kffb/dividend-history
-LILAP,$19.27,Unknown,0.5625,Liberty Latin America Ltd. 9.0% Fixed Rate Cumulative Perpetual Redeemable Series A Preference Shares,12/15/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/lilap/dividend-history
-MATW,$19.39,4 (Quarterly),0.26,Matthews International Corporation Class A Common Stock,12/14/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/matw/dividend-history
-MLAB,$127.93,4 (Quarterly),0.16,"Mesa Laboratories, Inc. Common Stock",12/15/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/mlab/dividend-history
-NUTX,$162.64,Unknown,2,Nutex Health Inc. Common Stock,12/14/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/nutx/dividend-history
-NWL,$5.30,4 (Quarterly),0.07,Newell Brands Inc. Common Stock,12/15/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/nwl/dividend-history
-PFIS,$69.06,4 (Quarterly),0.625,Peoples Financial Services Corp. Common Stock,12/15/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/pfis/dividend-history
-POWI,$39.16,4 (Quarterly),0.215,"Power Integrations, Inc. Common Stock",12/31/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/powi/dividend-history
-SATA,$85.00,Daily,0.0502,"Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",12/01/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/sata/dividend-history
-SATS,$86.20,Daily,0.0569,"Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",12/01/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/sats/dividend-history
-SIGIP,$14.72,Unknown,0.2875,"Selective Insurance Group, Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 4.60% Non-Cumulative Preferred Stock, Series B",12/15/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/sigip/dividend-history
-STEP,$41.84,Unknown,0.33,StepStone Group Inc. Class A Common Stock,12/15/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/step/dividend-history
-STRA,$50.70,4 (Quarterly),0.6,"Strategic Education, Inc. Common Stock",12/07/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/stra/dividend-history
-STRC,$93.60,Daily,0.04,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,12/01/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/strc/dividend-history
-TMUSI,$17.77,4 (Quarterly),0.34375,"T-Mobile US, Inc. 5.500% Senior Notes due June 2070",12/01/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/tmusi/dividend-history
-TMUSL,$20.15,4 (Quarterly),0.390625,"T-Mobile US, Inc. 6.250% Senior Notes due 2069",12/01/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/tmusl/dividend-history
-TMUSZ,$17.78,4 (Quarterly),0.34375,"T-Mobile US, Inc. 5.500% Senior Notes due March 2070",12/01/2026,11/30/2026,https://www.nasdaq.com/market-activity/stocks/tmusz/dividend-history
-ACNB,$64.98,4 (Quarterly),1.21,ACNB Corporation Common Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/acnb/dividend-history
-ATLCP,$20.99,Unknown,0.476563,"Atlanticus Holdings Corporation 7.625% Series B Cumulative Perpetual Preferred Stock, no par value per share",12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/atlcp/dividend-history
-CCNE,$33.66,4 (Quarterly),0.19,CNB Financial Corporation Common Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/ccne/dividend-history
-CHAD,$9.94,Daily,0.0053,DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock,12/02/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/chad/dividend-history
-CTHH,$12.60,4 (Quarterly),0.421875,Qwest Corporation 6.750% Senior Notes due 2052,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/cthh/dividend-history
-FFBC,$30.79,4 (Quarterly),0.26,First Financial Bancorp. Common Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/ffbc/dividend-history
-FGCPP,$27.38,4 (Quarterly),0.5,FG Communities Holdings Inc. 8.00% Cumulative Preferred Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/fgcpp/dividend-history
-FTAIM,$26.12,Unknown,0.59375,FTAI Aviation Ltd. 9.500% Fixed-Rate Reset Series D Cumulative Perpetual Redeemable Preferred Shares,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/ftaim/dividend-history
-GCMG,$12.61,4 (Quarterly),0.12,GCM Grosvenor Inc. Class A Common Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/gcmg/dividend-history
-GTX,$20.72,4 (Quarterly),0.08,Garrett Motion Inc. Common Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/gtx/dividend-history
-HLT,$356.25,4 (Quarterly),0.15,Hilton Worldwide Holdings Inc. Common Stock,12/29/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/hlt/dividend-history
-IBKR,$71.19,4 (Quarterly),0.15,"Interactive Brokers Group, Inc. Class A Common Stock",12/14/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/ibkr/dividend-history
-ITIC,$251.30,4 (Quarterly),19.73,Investors Title Company Common Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/itic/dividend-history
-LCNB,$19.15,4 (Quarterly),0.23,LCNB Corporation Common Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/lcnb/dividend-history
-LFVN,$4.15,4 (Quarterly),0.05,Lifevantage Corporation Common Stock (Delaware),12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/lfvn/dividend-history
-MCHPP,$49.02,Unknown,0.9375,Microchip Technology Incorporated Depositary Shares Each Representing a 1/20th Interest in a Share of 7.50% Series A Mandatory Convertible Preferred Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/mchpp/dividend-history
-MCRI,$104.55,4 (Quarterly),0.3,"Monarch Casino & Resort, Inc. Common Stock",12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/mcri/dividend-history
-MGEE,$78.60,4 (Quarterly),0.5083,"MGE Energy, Inc",12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/mgee/dividend-history
-MVBF,$22.76,4 (Quarterly),0.17,MVB Financial Corp. Common Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/mvbf/dividend-history
-NBTB,$50.43,4 (Quarterly),0.4,NBT Bancorp Inc. Common Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/nbtb/dividend-history
-PANL,$7.91,4 (Quarterly),0.1,Pangaea Logistics Solutions Ltd. Common Shares,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/panl/dividend-history
-POWWP,$24.10,Unknown,0.546875,Outdoor Holding Company 8.75% Series A Cumulative Redeemable Perpetual Preferred Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/powwp/dividend-history
-PTEN,$9.47,4 (Quarterly),0.1,"Patterson-UTI Energy, Inc. Common Stock",12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/pten/dividend-history
-RCKY,$49.72,4 (Quarterly),0.17,"Rocky Brands, Inc. Common Stock",12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/rcky/dividend-history
-SAFT,$104.44,4 (Quarterly),0.92,"Safety Insurance Group, Inc. Common Stock",12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/saft/dividend-history
-SATA,$85.00,Daily,0.0502,"Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",12/02/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/sata/dividend-history
-SATS,$86.20,Daily,0.0569,"Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",12/02/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/sats/dividend-history
-SBGI,$14.29,4 (Quarterly),0.25,"Sinclair, Inc. Class A Common Stock",12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/sbgi/dividend-history
-SBLK,$25.74,4 (Quarterly),1,Star Bulk Carriers Corp. Common Shares,12/11/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/sblk/dividend-history
-SSNC,$74.15,4 (Quarterly),0.3,"SS&C Technologies Holdings, Inc. Common Stock",12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/ssnc/dividend-history
-STRC,$93.60,Daily,0.03,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,12/02/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/strc/dividend-history
-STRRP,$9.20,Unknown,0.25,"Star Equity Holdings, Inc. 10% Series A Cumulative Perpetual Preferred Stock",12/10/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/strrp/dividend-history
-TCBS,$17.43,4 (Quarterly),0.09,"Texas Community Bancshares, Inc. Common Stock",12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/tcbs/dividend-history
-TPGXL,$20.16,Unknown,0.434375,"TPG Operating Group II, L.P. 6.950% Fixed-Rate Junior Subordinated Notes due 2064",12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/tpgxl/dividend-history
-TRMK,$43.58,4 (Quarterly),0.25,Trustmark Corporation Common Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/trmk/dividend-history
-TW,$126.38,4 (Quarterly),0.14,Tradeweb Markets Inc. Class A Common Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/tw/dividend-history
-TXRH,$178.05,4 (Quarterly),0.75,"Texas Roadhouse, Inc. Common Stock",12/29/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/txrh/dividend-history
-UFPI,$79.18,Unknown,0.36,"UFP Industries, Inc. Common Stock",12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/ufpi/dividend-history
-ULH,$27.90,4 (Quarterly),0.105,"Universal Logistics Holdings, Inc. Common Stock",1/06/2027,12/01/2026,https://www.nasdaq.com/market-activity/stocks/ulh/dividend-history
-VABK,$49.26,4 (Quarterly),0.38,Virginia National Bankshares Corporation Common Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/vabk/dividend-history
-VC,$80.05,4 (Quarterly),0.375,Visteon Corporation Common Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/vc/dividend-history
-WEN,$8.60,4 (Quarterly),0.07,Wendy's Company (The) Common Stock,12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/wen/dividend-history
-ZIONP,$16.25,Unknown,0.2955073,"Zions Bancorporation, N.A. Depositary Shares (Each representing 1/40th Interest in a Share of Series A Floating-Rate Non-Cumulative Perpetual Preferred Stock)",12/15/2026,12/01/2026,https://www.nasdaq.com/market-activity/stocks/zionp/dividend-history
-CHAD,$9.94,Daily,0.0053,DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock,12/03/2026,12/02/2026,https://www.nasdaq.com/market-activity/stocks/chad/dividend-history
-DSWL,$3.00,Unknown,0.1,"Deswell Industries, Inc. Common Shares",12/23/2026,12/02/2026,https://www.nasdaq.com/market-activity/stocks/dswl/dividend-history
-LRCX,$183.27,4 (Quarterly),0.33,Lam Research Corporation Common Stock,1/06/2027,12/02/2026,https://www.nasdaq.com/market-activity/stocks/lrcx/dividend-history
-NVDA,$128.3744,4 (Quarterly),0.25,NVIDIA Corporation Common Stock,12/23/2026,12/02/2026,https://www.nasdaq.com/market-activity/stocks/nvda/dividend-history
-ODFL,$168.09,4 (Quarterly),0.29,"Old Dominion Freight Line, Inc. Common Stock",12/16/2026,12/02/2026,https://www.nasdaq.com/market-activity/stocks/odfl/dividend-history
-PFG,$104.58,4 (Quarterly),0.85,Principal Financial Group Inc Common Stock,12/18/2026,12/02/2026,https://www.nasdaq.com/market-activity/stocks/pfg/dividend-history
-SATA,$85.00,Daily,0.0502,"Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",12/03/2026,12/02/2026,https://www.nasdaq.com/market-activity/stocks/sata/dividend-history
-SATS,$86.20,Daily,0.0569,"Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",12/03/2026,12/02/2026,https://www.nasdaq.com/market-activity/stocks/sats/dividend-history
-STRC,$93.60,Daily,0.03,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,12/03/2026,12/02/2026,https://www.nasdaq.com/market-activity/stocks/strc/dividend-history
-TFSL,$15.34,4 (Quarterly),0.3175,TFS Financial Corporation Common Stock,12/16/2026,12/02/2026,https://www.nasdaq.com/market-activity/stocks/tfsl/dividend-history
-TTEK,$36.95,4 (Quarterly),0.072,"Tetra Tech, Inc. Common Stock",12/11/2026,12/02/2026,https://www.nasdaq.com/market-activity/stocks/ttek/dividend-history
-WSC,$16.14,4 (Quarterly),0.07,WillScot Holdings Corporation Class A Common Stock,12/16/2026,12/02/2026,https://www.nasdaq.com/market-activity/stocks/wsc/dividend-history
+ACGLN,$14.58,Unknown,0.284375,"Arch Capital Group Ltd. Depositary Shares, each Representing a 1/1,000th Interest in a 4.550% Non-Cumulative Preferred Share, Series G",12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/acgln/dividend-history
+ACGLO,$17.55,Unknown,0.340625,"Arch Capital Group Ltd. Depositary Shares Each Representing 1/1,000th Interest in a Share of 5.45% Non-Cumulative Preferred Shares, Series F",12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/acglo/dividend-history
+ARCC,$18.40,4 (Quarterly),0.48,Ares Capital Corporation Common Stock,12/29/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/arcc/dividend-history
+BCIC,$5.58,12 (Monthly),0.09,BCP Investment Corporation Common Stock,12/30/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/bcic/dividend-history
+BPOPM,$25.10,12 (Monthly),0.127604,"Popular, Inc. Popular Capital Trust II - 6.125% Cumulative Monthly Income Trust Preferred Securities",1/04/2027,12/15/2026,https://www.nasdaq.com/market-activity/stocks/bpopm/dividend-history
+CBK,$30.56,4 (Quarterly),0.12,"Commercial Bancgroup, Inc. Common Stock",12/30/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/cbk/dividend-history
+CHAD,$9.85,252 (x/year),0.0053,DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock,12/16/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/chad/dividend-history
+COFS,$32.43,4 (Quarterly),0.3,"ChoiceOne Financial Services, Inc. Common Stock",12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/cofs/dividend-history
+CSWC,$23.2554,12 (Monthly),0.2534,Capital Southwest Corporation Common Stock,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/cswc/dividend-history
+CTBI,$63.11,4 (Quarterly),0.65,"Community Trust Bancorp, Inc. Common Stock",1/04/2027,12/15/2026,https://www.nasdaq.com/market-activity/stocks/ctbi/dividend-history
+DPZ,$358.50,4 (Quarterly),1.99,Domino's Pizza Inc Common Stock,12/30/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/dpz/dividend-history
+EFSC,$54.55,4 (Quarterly),0.36,Enterprise Financial Services Corporation Common Stock,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/efsc/dividend-history
+EPSN,$5.58,4 (Quarterly),0.0625,Epsilon Energy Ltd. Common Share,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/epsn/dividend-history
+FISI,$36.49,4 (Quarterly),0.32,"Financial Institutions, Inc. Common Stock",1/04/2027,12/15/2026,https://www.nasdaq.com/market-activity/stocks/fisi/dividend-history
+GECC,$4.98,4 (Quarterly),0.25,Great Elm Capital Corp. Common Stock,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/gecc/dividend-history
+GECCG,$24.80,4 (Quarterly),0.48975694,Great Elm Capital Corp. 7.75% Notes Due 2030,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/geccg/dividend-history
+GECCH,$24.87,4 (Quarterly),0.51345,Great Elm Capital Corp. 8.125% Notes Due 2029,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/gecch/dividend-history
+GECCI,$25.25,4 (Quarterly),0.537153,Great Elm Capital Corp. 8.50% NOTES DUE 2029,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/gecci/dividend-history
+GEGGL,$24.91,4 (Quarterly),0.45816,"Great Elm Group, Inc. 7.25% Notes due 2027",12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/geggl/dividend-history
+GIII,$28.80,4 (Quarterly),0.1,"G-III Apparel Group, LTD. Common Stock",12/29/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/giii/dividend-history
+GILD,$167.79,4 (Quarterly),0.82,"Gilead Sciences, Inc. Common Stock",12/30/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/gild/dividend-history
+HWBK,$39.73,4 (Quarterly),0.21,"Hawthorn Bancshares, Inc. Common Stock",1/01/2027,12/15/2026,https://www.nasdaq.com/market-activity/stocks/hwbk/dividend-history
+IPAR,$134.54,4 (Quarterly),0.8,"Interparfums, Inc. Common Stock",12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/ipar/dividend-history
+IRDM,$45.90,4 (Quarterly),0.16,Iridium Communications Inc Common Stock,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/irdm/dividend-history
+JJSF,$91.34,4 (Quarterly),0.8,J & J Snack Foods Corp. Common Stock,1/05/2027,12/15/2026,https://www.nasdaq.com/market-activity/stocks/jjsf/dividend-history
+JRVR,$2.61,4 (Quarterly),0.01,"James River Group Holdings, Inc. Common Stock",12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/jrvr/dividend-history
+MBIN,$45.27,4 (Quarterly),0.11,Merchants Bancorp Common Stock,1/04/2027,12/15/2026,https://www.nasdaq.com/market-activity/stocks/mbin/dividend-history
+MBINL,$21.84,Unknown,0.4765,"Merchants Bancorp Depositary Shares, Each Representing a 1/40thInterest in a Share of 7.25% Fixed Rate Series E Non-CumulativePerpetual Preferred Stock, without par value",1/04/2027,12/15/2026,https://www.nasdaq.com/market-activity/stocks/mbinl/dividend-history
+MBINM,$24.90,Unknown,0.5156,"Merchants Bancorp Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.25% Fixed-Rate Reset Series D Non-Cumulative Perpetual Preferred Stock",1/04/2027,12/15/2026,https://www.nasdaq.com/market-activity/stocks/mbinm/dividend-history
+MBINN,$17.24,4 (Quarterly),0.375,Merchants Bancorp Depositary Shares Preferred Series C,1/04/2027,12/15/2026,https://www.nasdaq.com/market-activity/stocks/mbinn/dividend-history
+MBNKO,$22.65,4 (Quarterly),0.5625,"Medallion Bank Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series G, par value $1.00 per share",1/04/2027,12/15/2026,https://www.nasdaq.com/market-activity/stocks/mbnko/dividend-history
+MNSBP,$22.22,4 (Quarterly),0.46875,"MainStreet Bancshares, Inc. Depositary Shares",12/30/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/mnsbp/dividend-history
+MSBIP,$24.65,Unknown,0.4844,"Midland States Bancorp, Inc. Depositary Shares Each Representing a 1/40th Interest in a Share of 7.750% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series A",12/30/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/msbip/dividend-history
+NTRSO,$16.5825,Unknown,0.29375,"Northern Trust Corporation Depositary Shares Each Representing a 1/1,000th Interest in a Share of Series E Non-Cumulative Perpetual Preferred Stock",1/01/2027,12/15/2026,https://www.nasdaq.com/market-activity/stocks/ntrso/dividend-history
+OCCI,$1.53,12 (Monthly),0.05,"OFS Credit Company, Inc. Common Stock",12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/occi/dividend-history
+OCCIM,$24.88,12 (Monthly),0.1640625,"OFS Credit Company, Inc. 7.875% Series F Term Preferred Stock",12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/occim/dividend-history
+OCCIN,$25.03,12 (Monthly),0.109375,"OFS Credit Company, Inc. 5.25% Series E Term Preferred Stock Due 2026",12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/occin/dividend-history
+OCSL,$11.5738,4 (Quarterly),0.32,Oaktree Specialty Lending Corporation Common Stock,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/ocsl/dividend-history
+OXLCG,$24.90,4 (Quarterly),0.496875,Oxford Lane Capital Corp. 7.95% Notes due 2032,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/oxlcg/dividend-history
+OXLCI,$25.50,4 (Quarterly),0.546875,Oxford Lane Capital Corp. 8.75% Notes due 2030,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/oxlci/dividend-history
+OXLCL,$23.96,4 (Quarterly),0.421875,Oxford Lane Capital Corp. 6.75% Notes due 2031,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/oxlcl/dividend-history
+PECO,$40.04,12 (Monthly),0.115,"Phillips Edison & Company, Inc. Common Stock",1/05/2027,12/15/2026,https://www.nasdaq.com/market-activity/stocks/peco/dividend-history
+QQQX,$27.06,4 (Quarterly),0.738,Nuveen NASDAQ 100 Dynamic Overwrite Fund Shares of Beneficial Interest,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/qqqx/dividend-history
+RRR,$46.49,4 (Quarterly),0.26,"Red Rock Resorts, Inc. Class A Common Stock",12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/rrr/dividend-history
+SATA,$71.20,252 (x/year),0.0502,"Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",12/16/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/sata/dividend-history
+SATS,$69.6997,252 (x/year),0.0569,"Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",12/16/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/sats/dividend-history
+SBCF,$28.935,4 (Quarterly),0.2,Seacoast Banking Corporation of Florida Common Stock,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/sbcf/dividend-history
+SELF,$4.82,4 (Quarterly),0.0725,"Global Self Storage, Inc. Common Stock",12/30/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/self/dividend-history
+SFNC,$18.84,4 (Quarterly),0.215,Simmons First National Corporation Class A Common Stock,1/04/2027,12/15/2026,https://www.nasdaq.com/market-activity/stocks/sfnc/dividend-history
+STRC,$91.95,252 (x/year),0.04,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,12/16/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/strc/dividend-history
+STRD,$59.49,4 (Quarterly),2.5,Strategy Inc 10.00% Series A Perpetual Stride Preferred Stock,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/strd/dividend-history
+STRF,$89.95,4 (Quarterly),2.5,Strategy Inc 10.00% Series A Perpetual Strife Preferred Stock,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/strf/dividend-history
+STRK,$59.8777,4 (Quarterly),2,Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock,12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/strk/dividend-history
+VLY,$12.30,4 (Quarterly),0.11,Valley National Bancorp Common Stock,1/04/2027,12/15/2026,https://www.nasdaq.com/market-activity/stocks/vly/dividend-history
+VLYPN,$25.01,4 (Quarterly),0.515625,"Valley National Bancorp 8.250% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series C",12/30/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/vlypn/dividend-history
+VLYPO,$23.17,4 (Quarterly),0.500132,"Valley National Bancorp 5.50% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series B",12/30/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/vlypo/dividend-history
+VLYPP,$24.19,4 (Quarterly),0.517321,"Valley National Bancorp 6.25% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series A",12/30/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/vlypp/dividend-history
+VRSK,$211.29,4 (Quarterly),0.5,"Verisk Analytics, Inc. Common Stock",12/31/2026,12/15/2026,https://www.nasdaq.com/market-activity/stocks/vrsk/dividend-history
+CHAD,$9.85,252 (x/year),0.0053,DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock,12/17/2026,12/16/2026,https://www.nasdaq.com/market-activity/stocks/chad/dividend-history
+CHSCL,$23.14,4 (Quarterly),0.46875,"CHS Inc Class B Cumulative Redeemable Preferred Stock, Series 4",12/31/2026,12/16/2026,https://www.nasdaq.com/market-activity/stocks/chscl/dividend-history
+CHSCM,$20.36,4 (Quarterly),0.421875,"CHS Inc Class B Reset Rate Cumulative Redeemable Preferred Stock, Series 3",12/31/2026,12/16/2026,https://www.nasdaq.com/market-activity/stocks/chscm/dividend-history
+CHSCN,$21.54,4 (Quarterly),0.44375,CHS Inc Preferred Class B Series 2 Reset Rate,12/31/2026,12/16/2026,https://www.nasdaq.com/market-activity/stocks/chscn/dividend-history
+CHSCO,$24.27,4 (Quarterly),0.492188,CHS Inc. Class B Cumulative Redeemable Preferred Stock,12/31/2026,12/16/2026,https://www.nasdaq.com/market-activity/stocks/chsco/dividend-history
+CHSCP,$25.25,4 (Quarterly),0.5,CHS Inc. 8% Cumulative Redeemable Preferred Stock,12/31/2026,12/16/2026,https://www.nasdaq.com/market-activity/stocks/chscp/dividend-history
+GWRS,$6.58,12 (Monthly),0.02533,"Global Water Resources, Inc. Common Stock",12/30/2026,12/16/2026,https://www.nasdaq.com/market-activity/stocks/gwrs/dividend-history
+HRZN,$3.16,12 (Monthly),0.06,Horizon Technology Finance Corporation Common Stock,1/15/2027,12/16/2026,https://www.nasdaq.com/market-activity/stocks/hrzn/dividend-history
+ISBA,$35.38,4 (Quarterly),0.29,Isabella Bank Corporation Common stock,12/18/2026,12/16/2026,https://www.nasdaq.com/market-activity/stocks/isba/dividend-history
+MRTN,$11.66,4 (Quarterly),0.06,"Marten Transport, Ltd. Common Stock",12/30/2026,12/16/2026,https://www.nasdaq.com/market-activity/stocks/mrtn/dividend-history
+NRIM,$20.89,4 (Quarterly),0.17,Northrim BanCorp Inc Common Stock,12/24/2026,12/16/2026,https://www.nasdaq.com/market-activity/stocks/nrim/dividend-history
+RAND,$9.095,4 (Quarterly),0.29,Rand Capital Corporation Common Stock,12/30/2026,12/16/2026,https://www.nasdaq.com/market-activity/stocks/rand/dividend-history
+RICK,$26.32,4 (Quarterly),0.08,"RCI Hospitality Holdings, Inc. Common Stock",12/30/2026,12/16/2026,https://www.nasdaq.com/market-activity/stocks/rick/dividend-history
+SATA,$71.20,252 (x/year),0.0502,"Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",12/17/2026,12/16/2026,https://www.nasdaq.com/market-activity/stocks/sata/dividend-history
+SATS,$69.6997,252 (x/year),0.0569,"Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",12/17/2026,12/16/2026,https://www.nasdaq.com/market-activity/stocks/sats/dividend-history
+STRC,$91.95,252 (x/year),0.03,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,12/17/2026,12/16/2026,https://www.nasdaq.com/market-activity/stocks/strc/dividend-history
+TROW,$98.85,4 (Quarterly),1.3,"T. Rowe Price Group, Inc. Common Stock",12/29/2026,12/16/2026,https://www.nasdaq.com/market-activity/stocks/trow/dividend-history
+ASO,$60.00,4 (Quarterly),0.15,"Academy Sports and Outdoors, Inc. Common Stock",1/14/2027,12/17/2026,https://www.nasdaq.com/market-activity/stocks/aso/dividend-history
+CHAD,$9.85,252 (x/year),0.0053,DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock,12/18/2026,12/17/2026,https://www.nasdaq.com/market-activity/stocks/chad/dividend-history
+HERZ,$13.28,Unknown,0.17,"Herzfeld Credit Income Fund, Inc. Common Stock",12/31/2026,12/17/2026,https://www.nasdaq.com/market-activity/stocks/herz/dividend-history
+MEOH,$60.48,4 (Quarterly),0.185,Methanex Corporation Common Stock,12/31/2026,12/17/2026,https://www.nasdaq.com/market-activity/stocks/meoh/dividend-history
+NDSN,$320.00,4 (Quarterly),0.94,Nordson Corporation Common Stock,1/04/2027,12/17/2026,https://www.nasdaq.com/market-activity/stocks/ndsn/dividend-history
+NMFC,$6.21,4 (Quarterly),0.25,New Mountain Finance Corporation Common Stock,12/31/2026,12/17/2026,https://www.nasdaq.com/market-activity/stocks/nmfc/dividend-history
+OLED,$72.45,4 (Quarterly),0.5,Universal Display Corporation Common Stock,12/31/2026,12/17/2026,https://www.nasdaq.com/market-activity/stocks/oled/dividend-history
+OXLC,$5.41,12 (Monthly),0.2,Oxford Lane Capital Corp. Common Stock,12/31/2026,12/17/2026,https://www.nasdaq.com/market-activity/stocks/oxlc/dividend-history
+OXLCM,$24.60,12 (Monthly),0.171875,"Oxford Lane Capital Corp. Preferred Stock Shares, 8.25% Series 2031",12/31/2026,12/17/2026,https://www.nasdaq.com/market-activity/stocks/oxlcm/dividend-history
+OXLCN,$24.24,12 (Monthly),0.1484375,Oxford Lane Capital Corp. 7.125% Series 2029 Term Preferred Stock,12/31/2026,12/17/2026,https://www.nasdaq.com/market-activity/stocks/oxlcn/dividend-history
+OXLCO,$23.585,12 (Monthly),0.125,"Oxford Lane Capital Corp. Preferred Stock Shares, 6.00% Series 2029",12/31/2026,12/17/2026,https://www.nasdaq.com/market-activity/stocks/oxlco/dividend-history
+OXSQ,$0.6995,12 (Monthly),0.035,Oxford Square Capital Corp. Common Stock,12/31/2026,12/17/2026,https://www.nasdaq.com/market-activity/stocks/oxsq/dividend-history
+SATA,$71.20,252 (x/year),0.0502,"Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",12/18/2026,12/17/2026,https://www.nasdaq.com/market-activity/stocks/sata/dividend-history
+SATS,$69.6997,252 (x/year),0.0569,"Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",12/18/2026,12/17/2026,https://www.nasdaq.com/market-activity/stocks/sats/dividend-history
+STRC,$91.95,252 (x/year),0.03,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,12/18/2026,12/17/2026,https://www.nasdaq.com/market-activity/stocks/strc/dividend-history
+SWBI,$15.54,4 (Quarterly),0.13,"Smith & Wesson Brands, Inc. Common Stock",1/04/2027,12/17/2026,https://www.nasdaq.com/market-activity/stocks/swbi/dividend-history
+TCPC,$3.98,4 (Quarterly),0.17,BlackRock TCP Capital Corp. Common Stock,12/31/2026,12/17/2026,https://www.nasdaq.com/market-activity/stocks/tcpc/dividend-history
+UTMD,$69.57,4 (Quarterly),0.315,"Utah Medical Products, Inc. Common Stock",1/05/2027,12/17/2026,https://www.nasdaq.com/market-activity/stocks/utmd/dividend-history
+BBCP,$9.32,Unknown,0.13,"Concrete Pumping Holdings, Inc. Common Stock",1/04/2027,12/18/2026,https://www.nasdaq.com/market-activity/stocks/bbcp/dividend-history
+CHAD,$9.85,252 (x/year),0.0053,DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock,12/21/2026,12/18/2026,https://www.nasdaq.com/market-activity/stocks/chad/dividend-history
+FDUS,$19.08,4 (Quarterly),0.54,Fidus Investment Corporation Common Stock,12/29/2026,12/18/2026,https://www.nasdaq.com/market-activity/stocks/fdus/dividend-history
+GBLI,$20.01,4 (Quarterly),0.35,"Global Indemnity Group, LLC Class A Common Stock",12/30/2026,12/18/2026,https://www.nasdaq.com/market-activity/stocks/gbli/dividend-history
+HBAN,$13.30,4 (Quarterly),0.155,Huntington Bancshares Incorporated Common Stock,1/04/2027,12/18/2026,https://www.nasdaq.com/market-activity/stocks/hban/dividend-history
+HOFT,$11.66,4 (Quarterly),0.115,Hooker Furnishings Corporation Common Stock,12/30/2026,12/18/2026,https://www.nasdaq.com/market-activity/stocks/hoft/dividend-history
+MWH,$26.90,Unknown,1.03,"SOLV Energy, Inc. Class A Common Stock",12/28/2026,12/18/2026,https://www.nasdaq.com/market-activity/stocks/mwh/dividend-history
+OFLX,$21.70,4 (Quarterly),0.34,"Omega Flex, Inc. Common Stock",1/06/2027,12/18/2026,https://www.nasdaq.com/market-activity/stocks/oflx/dividend-history
+OFS,$3.28,4 (Quarterly),0.17,OFS Capital Corporation Common Stock,1/07/2027,12/18/2026,https://www.nasdaq.com/market-activity/stocks/ofs/dividend-history
+PCAR,$106.20,Unknown,1.8,PACCAR Inc. Common Stock,1/06/2027,12/18/2026,https://www.nasdaq.com/market-activity/stocks/pcar/dividend-history
+RBCAA,$79.50,4 (Quarterly),0.495,"Republic Bancorp, Inc. Class A Common Stock",1/15/2027,12/18/2026,https://www.nasdaq.com/market-activity/stocks/rbcaa/dividend-history
+SATA,$71.20,252 (x/year),0.0502,"Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",12/21/2026,12/18/2026,https://www.nasdaq.com/market-activity/stocks/sata/dividend-history
+SATS,$69.6997,252 (x/year),0.0569,"Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",12/21/2026,12/18/2026,https://www.nasdaq.com/market-activity/stocks/sats/dividend-history
+STRC,$91.95,252 (x/year),0.09,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,12/21/2026,12/18/2026,https://www.nasdaq.com/market-activity/stocks/strc/dividend-history
+VIRC,$5.38,4 (Quarterly),0.025,Virco Manufacturing Corporation Common Stock,1/08/2027,12/18/2026,https://www.nasdaq.com/market-activity/stocks/virc/dividend-history
+BRKR,$55.9691,4 (Quarterly),0.05,Bruker Corporation Common Stock,1/07/2027,12/21/2026,https://www.nasdaq.com/market-activity/stocks/brkr/dividend-history
+CHAD,$9.85,252 (x/year),0.0053,DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock,12/22/2026,12/21/2026,https://www.nasdaq.com/market-activity/stocks/chad/dividend-history
+CHMG,$73.35,4 (Quarterly),0.36,Chemung Financial Corp Common Stock,1/04/2027,12/21/2026,https://www.nasdaq.com/market-activity/stocks/chmg/dividend-history
+ESLT,$763.00,Unknown,1,Elbit Systems Ltd. Ordinary Shares,1/04/2027,12/21/2026,https://www.nasdaq.com/market-activity/stocks/eslt/dividend-history
+GAIN,$13.81,12 (Monthly),0.08,Gladstone Investment Corporation Business Development Company,12/31/2026,12/21/2026,https://www.nasdaq.com/market-activity/stocks/gain/dividend-history
+GLAD,$17.40,12 (Monthly),0.15,Gladstone Capital Corporation Common Stock,12/31/2026,12/21/2026,https://www.nasdaq.com/market-activity/stocks/glad/dividend-history
+GOOD,$8.75,12 (Monthly),0.1,Gladstone Commercial Corporation Real Estate Investment Trust,12/31/2026,12/21/2026,https://www.nasdaq.com/market-activity/stocks/good/dividend-history
+GOODN,$20.25,12 (Monthly),0.138021,Gladstone Commercial Corporation 6.625% Series E Cumulative Redeemable Preferred Stock,12/31/2026,12/21/2026,https://www.nasdaq.com/market-activity/stocks/goodn/dividend-history
+GOODO,$18.20,12 (Monthly),0.125,"Gladstone Commercial Corporation 6.00% Series G Cumulative Redeemable Preferred Stock, par value $0.001 per share",12/31/2026,12/21/2026,https://www.nasdaq.com/market-activity/stocks/goodo/dividend-history
+HLNE,$75.18,4 (Quarterly),0.6,Hamilton Lane Incorporated Class A Common Stock,1/07/2027,12/21/2026,https://www.nasdaq.com/market-activity/stocks/hlne/dividend-history
+LAMR,$155.95,4 (Quarterly),2.05,Lamar Advertising Company Class A Common Stock,12/31/2026,12/21/2026,https://www.nasdaq.com/market-activity/stocks/lamr/dividend-history
+LAND,$6.73,12 (Monthly),0.0467,Gladstone Land Corporation Common Stock,12/31/2026,12/21/2026,https://www.nasdaq.com/market-activity/stocks/land/dividend-history
+LANDO,$18.35,Unknown,0.125,Gladstone Land Corporation 6.00% Series B Cumulative Redeemable Preferred Stock,12/31/2026,12/21/2026,https://www.nasdaq.com/market-activity/stocks/lando/dividend-history
+LANDP,$18.25,12 (Monthly),0.125,Gladstone Land Corporation 6.00% Series C Cumulative Redeemable Preferred Stock,12/31/2026,12/21/2026,https://www.nasdaq.com/market-activity/stocks/landp/dividend-history
+PWRL,$10.22,12 (Monthly),0.0812,Powerlaw Corp. Common Stock,12/30/2026,12/21/2026,https://www.nasdaq.com/market-activity/stocks/pwrl/dividend-history
+SATA,$71.20,252 (x/year),0.0502,"Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",12/22/2026,12/21/2026,https://www.nasdaq.com/market-activity/stocks/sata/dividend-history
+SATS,$69.6997,252 (x/year),0.0569,"Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",12/22/2026,12/21/2026,https://www.nasdaq.com/market-activity/stocks/sats/dividend-history
+STRC,$91.95,252 (x/year),0.03,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,12/22/2026,12/21/2026,https://www.nasdaq.com/market-activity/stocks/strc/dividend-history
+SYBT,$68.33,4 (Quarterly),0.33,"Stock Yards Bancorp, Inc. Common Stock",12/31/2026,12/21/2026,https://www.nasdaq.com/market-activity/stocks/sybt/dividend-history
+VGAS,$1.3516,Unknown,0.54,"Verde Clean Fuels, Inc. Class A Common Stock",12/18/2026,12/21/2026,https://www.nasdaq.com/market-activity/stocks/vgas/dividend-history
+WHF,$8.41,Unknown,0.25,"WhiteHorse Finance, Inc. Common Stock",1/06/2027,12/21/2026,https://www.nasdaq.com/market-activity/stocks/whf/dividend-history
+BSVN,$52.57,4 (Quarterly),0.3,Bank7 Corp. Common stock,1/06/2027,12/22/2026,https://www.nasdaq.com/market-activity/stocks/bsvn/dividend-history
+CHAD,$9.85,252 (x/year),0.0053,DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock,12/23/2026,12/22/2026,https://www.nasdaq.com/market-activity/stocks/chad/dividend-history
+GFS,$36.58,4 (Quarterly),0.12,GlobalFoundries Inc. Ordinary Shares,1/14/2027,12/22/2026,https://www.nasdaq.com/market-activity/stocks/gfs/dividend-history
+GLDI,$124.00,12 (Monthly),0.696,"Credit Suisse X-Links Gold Shares Covered Call ETNs due February 2, 2033",12/29/2026,12/22/2026,https://www.nasdaq.com/market-activity/stocks/gldi/dividend-history
+GSM,$2.31,4 (Quarterly),0.015,Ferroglobe PLC Ordinary Shares,12/30/2026,12/22/2026,https://www.nasdaq.com/market-activity/stocks/gsm/dividend-history
+QCRH,$89.18,4 (Quarterly),0.15,"QCR Holdings, Inc. Common Stock",1/06/2027,12/22/2026,https://www.nasdaq.com/market-activity/stocks/qcrh/dividend-history
+SATA,$71.20,252 (x/year),0.0502,"Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",12/23/2026,12/22/2026,https://www.nasdaq.com/market-activity/stocks/sata/dividend-history
+SATS,$69.6997,252 (x/year),0.0569,"Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",12/23/2026,12/22/2026,https://www.nasdaq.com/market-activity/stocks/sats/dividend-history
+SEIC,$102.70,2 (Semi-Annual),0.56,SEI Investments Company Common Stock,1/11/2027,12/22/2026,https://www.nasdaq.com/market-activity/stocks/seic/dividend-history
+SLVO,$47.6605,12 (Monthly),0.5392,"Credit Suisse X-Links Silver Shares Covered Call ETNs due April 21, 2033",12/29/2026,12/22/2026,https://www.nasdaq.com/market-activity/stocks/slvo/dividend-history
+STRC,$91.95,252 (x/year),0.03,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,12/23/2026,12/22/2026,https://www.nasdaq.com/market-activity/stocks/strc/dividend-history
+USOI,$38.0837,12 (Monthly),1.4395,Credit Suisse AG Credit Suisse X-Links Crude Oil Shares Covered Call ETN,12/29/2026,12/22/2026,https://www.nasdaq.com/market-activity/stocks/usoi/dividend-history
+BFC,$129.38,4 (Quarterly),0.65,Bank First Corporation Common Stock,1/06/2027,12/23/2026,https://www.nasdaq.com/market-activity/stocks/bfc/dividend-history
+CHAD,$9.85,252 (x/year),0.0053,DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock,12/24/2026,12/23/2026,https://www.nasdaq.com/market-activity/stocks/chad/dividend-history
+CINF,$180.66,4 (Quarterly),0.94,Cincinnati Financial Corporation Common Stock,1/15/2027,12/23/2026,https://www.nasdaq.com/market-activity/stocks/cinf/dividend-history
+ITRN,$49.27,4 (Quarterly),0.5,Ituran Location and Control Ltd. Ordinary Shares,1/06/2027,12/23/2026,https://www.nasdaq.com/market-activity/stocks/itrn/dividend-history
+SATA,$71.20,252 (x/year),0.0502,"Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",12/24/2026,12/23/2026,https://www.nasdaq.com/market-activity/stocks/sata/dividend-history
+SATS,$69.6997,252 (x/year),0.0569,"Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",12/24/2026,12/23/2026,https://www.nasdaq.com/market-activity/stocks/sats/dividend-history
+STRC,$91.95,252 (x/year),0.04,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,12/24/2026,12/23/2026,https://www.nasdaq.com/market-activity/stocks/strc/dividend-history
+STX,$510.00,4 (Quarterly),0.76,Seagate Technology Holdings PLC Ordinary Shares (Ireland),1/07/2027,12/23/2026,https://www.nasdaq.com/market-activity/stocks/stx/dividend-history
+BANX,$18.06,12 (Monthly),0.1,ArrowMark Financial Corp. Common Stock,12/31/2026,12/24/2026,https://www.nasdaq.com/market-activity/stocks/banx/dividend-history
+CHAD,$9.85,252 (x/year),0.0053,DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock,12/28/2026,12/24/2026,https://www.nasdaq.com/market-activity/stocks/chad/dividend-history
+HCKT,$13.20,4 (Quarterly),0.12,Hackett Group Inc (The). Common Stock,1/08/2027,12/24/2026,https://www.nasdaq.com/market-activity/stocks/hckt/dividend-history
+IMPPP,$25.30,Unknown,0.546875,Imperial Petroleum Inc. 8.75% Series A Cumulative Redeemable Perpetual Preferred Shares,12/30/2026,12/24/2026,https://www.nasdaq.com/market-activity/stocks/imppp/dividend-history
+SATA,$71.20,252 (x/year),0.0502,"Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",12/28/2026,12/24/2026,https://www.nasdaq.com/market-activity/stocks/sata/dividend-history
+SATS,$69.6997,252 (x/year),0.0569,"Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",12/28/2026,12/24/2026,https://www.nasdaq.com/market-activity/stocks/sats/dividend-history
+SHIP,$15.80,4 (Quarterly),0.4,Seanergy Maritime Holdings Corp. Common Stock,1/08/2027,12/24/2026,https://www.nasdaq.com/market-activity/stocks/ship/dividend-history
+STRC,$91.95,252 (x/year),0.12,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,12/28/2026,12/24/2026,https://www.nasdaq.com/market-activity/stocks/strc/dividend-history
+USEA,$3.38,4 (Quarterly),0.2,United Maritime Corporation Common Stock,1/08/2027,12/24/2026,https://www.nasdaq.com/market-activity/stocks/usea/dividend-history
+CHAD,$9.85,252 (x/year),0.0053,DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock,12/29/2026,12/28/2026,https://www.nasdaq.com/market-activity/stocks/chad/dividend-history
+FGBI,$9.48,4 (Quarterly),0.01,"First Guaranty Bancshares, Inc. Common Stock",12/31/2026,12/28/2026,https://www.nasdaq.com/market-activity/stocks/fgbi/dividend-history
+FLXS,$62.94,4 (Quarterly),0.25,"Flexsteel Industries, Inc. Common Stock",1/07/2027,12/28/2026,https://www.nasdaq.com/market-activity/stocks/flxs/dividend-history
+SATA,$71.20,252 (x/year),0.0502,"Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",12/29/2026,12/28/2026,https://www.nasdaq.com/market-activity/stocks/sata/dividend-history
+SATS,$69.6997,252 (x/year),0.0569,"Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",12/29/2026,12/28/2026,https://www.nasdaq.com/market-activity/stocks/sats/dividend-history
+STRC,$91.95,252 (x/year),0.03,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,12/29/2026,12/28/2026,https://www.nasdaq.com/market-activity/stocks/strc/dividend-history
+TOWN,$32.48,4 (Quarterly),0.28,TowneBank Common Stock,1/12/2027,12/28/2026,https://www.nasdaq.com/market-activity/stocks/town/dividend-history
