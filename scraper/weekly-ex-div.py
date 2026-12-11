@@ -1410,204 +1410,100 @@ def calculate_dividend_frequency(dates):
     dates = sorted(set(dates))
 
     if len(dates) < 3:
+
         return None
 
-    # Use the most recent 17 dividend dates.
-    # This prevents older payment schedules from
-    # interfering with the current frequency.
-
-    dates = dates[-17:]
-
-    calendar_intervals = []
-    business_intervals = []
-
-    # ========================================================
-    # CALCULATE CALENDAR AND BUSINESS DAY INTERVALS
-    # ========================================================
+    intervals = []
 
     for index in range(1, len(dates)):
 
-        previous_date = dates[index - 1]
-        current_date = dates[index]
-
-        calendar_days = (
-            current_date - previous_date
+        difference = (
+            dates[index]
+            - dates[index - 1]
         ).days
 
-        if calendar_days <= 0:
-            continue
+        if difference > 0:
 
-        calendar_intervals.append(calendar_days)
+            intervals.append(difference)
 
-        business_days = 0
+    if len(intervals) < 2:
 
-        check_date = previous_date
-
-        while check_date < current_date:
-
-            check_date += timedelta(days=1)
-
-            if check_date.weekday() < 5:
-                business_days += 1
-
-        business_intervals.append(business_days)
-
-    if not calendar_intervals:
         return None
 
     print()
-    print("DIVIDEND FREQUENCY ANALYSIS")
-    print(f"Calendar intervals: {calendar_intervals}")
-    print(f"Business intervals: {business_intervals}")
+    print("Ex/EFF intervals:")
 
-    # ========================================================
-    # DAILY DIVIDENDS — HIGHEST PRIORITY
-    # ========================================================
+    for interval in intervals:
 
-    interval_count = len(business_intervals)
-
-    consecutive_business_days = sum(
-        1
-        for interval in business_intervals
-        if interval == 1
-    )
-
-    short_business_intervals = sum(
-        1
-        for interval in business_intervals
-        if 1 <= interval <= 2
-    )
-
-    daily_ratio = (
-        consecutive_business_days / interval_count
-    )
-
-    short_interval_ratio = (
-        short_business_intervals / interval_count
-    )
-
-    # Daily dividends normally occur every business day.
-    #
-    # Friday to Monday = 1 business day.
-    # Friday to Tuesday after a Monday holiday = 2.
-    #
-    # Allow occasional holidays or missing records.
-
-    if (
-        daily_ratio >= 0.60
-        and short_interval_ratio >= 0.80
-        and median(business_intervals) == 1
-    ):
-
-        print("Frequency detected: Daily")
-
-        return 252
-
-    # ========================================================
-    # OTHER DIVIDEND FREQUENCIES
-    # ========================================================
+        print(f"  {interval} days")
 
     schedules = [
-
-        # Payments per year, expected interval, tolerance
-
-        (52, 7, 2),          # Weekly
-        (26, 14, 3),         # Bi-weekly
-        (24, 15.22, 4),      # Semi-monthly
-        (12, 30.44, 7),      # Monthly
-        (6, 60.83, 12),      # Every two months
-        (4, 91.25, 18),      # Quarterly
-        (3, 121.67, 24),     # Three times per year
-        (2, 182.5, 30),      # Semi-annual
-        (1, 365.25, 45)      # Annual
-
+        (365, 1),
+        (52, 7),
+        (26, 14),
+        (12, 30.44),
+        (6, 60.83),
+        (4, 91.25),
+        (3, 121.67),
+        (2, 182.5),
+        (1, 365)
     ]
 
     best_frequency = None
-    best_score = None
-    best_match_ratio = 0
 
-    median_days = median(calendar_intervals)
+    best_score = (
+        -1,
+        float("-inf")
+    )
 
-    for frequency, expected_days, tolerance in schedules:
+    for frequency, expected_days in schedules:
 
-        matching_intervals = [
+        matches = 0
 
-            interval
+        total_error = 0
 
-            for interval in calendar_intervals
+        for interval in intervals:
 
-            if abs(
+            error = abs(
                 interval - expected_days
-            ) <= tolerance
+            )
 
-        ]
+            tolerance = max(
+                5,
+                expected_days * 0.15
+            )
+
+            if error <= tolerance:
+
+                matches += 1
+
+                total_error += error
 
         match_ratio = (
-            len(matching_intervals)
-            / len(calendar_intervals)
+            matches / len(intervals)
         )
-
-        median_error = abs(
-            median_days - expected_days
-        )
-
-        if matching_intervals:
-
-            average_error = sum(
-
-                abs(interval - expected_days)
-
-                for interval in matching_intervals
-
-            ) / len(matching_intervals)
-
-        else:
-
-            average_error = float("inf")
 
         score = (
-
             match_ratio,
-            -median_error / expected_days,
-            -average_error / expected_days
-
+            -total_error
         )
 
-        if best_score is None or score > best_score:
+        if score > best_score:
 
             best_score = score
-            best_frequency = frequency
-            best_match_ratio = match_ratio
 
-    # ========================================================
-    # VERIFY FREQUENCY
-    # ========================================================
+            best_frequency = frequency
 
     if best_frequency is None:
 
-        print("Frequency detected: Unknown")
-
         return None
 
-    if best_match_ratio < 0.60:
-
-        print("Frequency detected: Unknown")
-        print("Insufficient consistent dividend history.")
+    if best_score[0] < 0.60:
 
         return None
-
-    print(
-        f"Frequency detected: "
-        f"{best_frequency} payments per year"
-    )
-
-    print(
-        f"Confidence ratio: "
-        f"{best_match_ratio:.2f}"
-    )
 
     return best_frequency
+
 
 # ============================================================
 # MEDIAN DIVIDEND INTERVAL
