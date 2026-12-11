@@ -1,0 +1,3390 @@
+{
+    "date": "2026-12-15",
+    "generated_on": "2026-12-11",
+    "cutoff_date": "2026-12-28",
+    "dividends": [
+        {
+            "ticker": "ACGLN",
+            "price": "$14.58",
+            "dividend_frequency": "Unknown",
+            "amount": "0.284375",
+            "company": "Arch Capital Group Ltd. Depositary Shares, each Representing a 1/1,000th Interest in a 4.550% Non-Cumulative Preferred Share, Series G",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/acgln/dividend-history"
+        },
+        {
+            "ticker": "ACGLO",
+            "price": "$17.55",
+            "dividend_frequency": "Unknown",
+            "amount": "0.340625",
+            "company": "Arch Capital Group Ltd. Depositary Shares Each Representing 1/1,000th Interest in a Share of 5.45% Non-Cumulative Preferred Shares, Series F",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/acglo/dividend-history"
+        },
+        {
+            "ticker": "ARCC",
+            "price": "$18.29",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.48",
+            "company": "Ares Capital Corporation Common Stock",
+            "payment_date": "12/29/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/arcc/dividend-history"
+        },
+        {
+            "ticker": "BCIC",
+            "price": "$5.58",
+            "dividend_frequency": "Unknown",
+            "amount": "0.09",
+            "company": "BCP Investment Corporation Common Stock",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/bcic/dividend-history"
+        },
+        {
+            "ticker": "BPOPM",
+            "price": "$25.10",
+            "dividend_frequency": "Unknown",
+            "amount": "0.127604",
+            "company": "Popular, Inc. Popular Capital Trust II - 6.125% Cumulative Monthly Income Trust Preferred Securities",
+            "payment_date": "1/04/2027",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/bpopm/dividend-history"
+        },
+        {
+            "ticker": "CBK",
+            "price": "$30.56",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.12",
+            "company": "Commercial Bancgroup, Inc. Common Stock",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/cbk/dividend-history"
+        },
+        {
+            "ticker": "CHAD",
+            "price": "$9.85",
+            "dividend_frequency": "Daily",
+            "amount": "0.0053",
+            "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+            "payment_date": "12/16/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+        },
+        {
+            "ticker": "COFS",
+            "price": "$32.43",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.3",
+            "company": "ChoiceOne Financial Services, Inc. Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/cofs/dividend-history"
+        },
+        {
+            "ticker": "CSWC",
+            "price": "$23.11",
+            "dividend_frequency": "Unknown",
+            "amount": "0.2534",
+            "company": "Capital Southwest Corporation Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/cswc/dividend-history"
+        },
+        {
+            "ticker": "CTBI",
+            "price": "$63.11",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.65",
+            "company": "Community Trust Bancorp, Inc. Common Stock",
+            "payment_date": "1/04/2027",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/ctbi/dividend-history"
+        },
+        {
+            "ticker": "DPZ",
+            "price": "$366.86",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "1.99",
+            "company": "Domino's Pizza Inc Common Stock",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/dpz/dividend-history"
+        },
+        {
+            "ticker": "EFSC",
+            "price": "$54.55",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.36",
+            "company": "Enterprise Financial Services Corporation Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/efsc/dividend-history"
+        },
+        {
+            "ticker": "EPSN",
+            "price": "$5.58",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.0625",
+            "company": "Epsilon Energy Ltd. Common Share",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/epsn/dividend-history"
+        },
+        {
+            "ticker": "FISI",
+            "price": "$36.49",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.32",
+            "company": "Financial Institutions, Inc. Common Stock",
+            "payment_date": "1/04/2027",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/fisi/dividend-history"
+        },
+        {
+            "ticker": "GECC",
+            "price": "$4.98",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.25",
+            "company": "Great Elm Capital Corp. Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gecc/dividend-history"
+        },
+        {
+            "ticker": "GECCG",
+            "price": "$24.80",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.48975694",
+            "company": "Great Elm Capital Corp. 7.75% Notes Due 2030",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/geccg/dividend-history"
+        },
+        {
+            "ticker": "GECCH",
+            "price": "$24.87",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.51345",
+            "company": "Great Elm Capital Corp. 8.125% Notes Due 2029",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gecch/dividend-history"
+        },
+        {
+            "ticker": "GECCI",
+            "price": "$25.25",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.537153",
+            "company": "Great Elm Capital Corp. 8.50% NOTES DUE 2029",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gecci/dividend-history"
+        },
+        {
+            "ticker": "GEGGL",
+            "price": "$24.91",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.45816",
+            "company": "Great Elm Group, Inc. 7.25% Notes due 2027",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/geggl/dividend-history"
+        },
+        {
+            "ticker": "GIII",
+            "price": "$28.80",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.1",
+            "company": "G-III Apparel Group, LTD. Common Stock",
+            "payment_date": "12/29/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/giii/dividend-history"
+        },
+        {
+            "ticker": "GILD",
+            "price": "$168.0735",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.82",
+            "company": "Gilead Sciences, Inc. Common Stock",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gild/dividend-history"
+        },
+        {
+            "ticker": "HWBK",
+            "price": "$39.73",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.21",
+            "company": "Hawthorn Bancshares, Inc. Common Stock",
+            "payment_date": "1/01/2027",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/hwbk/dividend-history"
+        },
+        {
+            "ticker": "IPAR",
+            "price": "$134.54",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.8",
+            "company": "Interparfums, Inc. Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/ipar/dividend-history"
+        },
+        {
+            "ticker": "IRDM",
+            "price": "$45.99",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.16",
+            "company": "Iridium Communications Inc Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/irdm/dividend-history"
+        },
+        {
+            "ticker": "JJSF",
+            "price": "$91.34",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.8",
+            "company": "J & J Snack Foods Corp. Common Stock",
+            "payment_date": "1/05/2027",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/jjsf/dividend-history"
+        },
+        {
+            "ticker": "JRVR",
+            "price": "$2.61",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.01",
+            "company": "James River Group Holdings, Inc. Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/jrvr/dividend-history"
+        },
+        {
+            "ticker": "MBIN",
+            "price": "$45.27",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.11",
+            "company": "Merchants Bancorp Common Stock",
+            "payment_date": "1/04/2027",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/mbin/dividend-history"
+        },
+        {
+            "ticker": "MBINL",
+            "price": "$21.84",
+            "dividend_frequency": "Unknown",
+            "amount": "0.4765",
+            "company": "Merchants Bancorp Depositary Shares, Each Representing a 1/40thInterest in a Share of 7.25% Fixed Rate Series E Non-CumulativePerpetual Preferred Stock, without par value",
+            "payment_date": "1/04/2027",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/mbinl/dividend-history"
+        },
+        {
+            "ticker": "MBINM",
+            "price": "$24.90",
+            "dividend_frequency": "Unknown",
+            "amount": "0.5156",
+            "company": "Merchants Bancorp Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.25% Fixed-Rate Reset Series D Non-Cumulative Perpetual Preferred Stock",
+            "payment_date": "1/04/2027",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/mbinm/dividend-history"
+        },
+        {
+            "ticker": "MBINN",
+            "price": "$17.24",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.375",
+            "company": "Merchants Bancorp Depositary Shares Preferred Series C",
+            "payment_date": "1/04/2027",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/mbinn/dividend-history"
+        },
+        {
+            "ticker": "MBNKO",
+            "price": "$22.65",
+            "dividend_frequency": "Unknown",
+            "amount": "0.5625",
+            "company": "Medallion Bank Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series G, par value $1.00 per share",
+            "payment_date": "1/04/2027",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/mbnko/dividend-history"
+        },
+        {
+            "ticker": "MNSBP",
+            "price": "$22.22",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.46875",
+            "company": "MainStreet Bancshares, Inc. Depositary Shares",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/mnsbp/dividend-history"
+        },
+        {
+            "ticker": "MSBIP",
+            "price": "$24.65",
+            "dividend_frequency": "Unknown",
+            "amount": "0.4844",
+            "company": "Midland States Bancorp, Inc. Depositary Shares Each Representing a 1/40th Interest in a Share of 7.750% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series A",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/msbip/dividend-history"
+        },
+        {
+            "ticker": "NTRSO",
+            "price": "$16.5825",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.29375",
+            "company": "Northern Trust Corporation Depositary Shares Each Representing a 1/1,000th Interest in a Share of Series E Non-Cumulative Perpetual Preferred Stock",
+            "payment_date": "1/01/2027",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/ntrso/dividend-history"
+        },
+        {
+            "ticker": "OCCI",
+            "price": "$1.53",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.05",
+            "company": "OFS Credit Company, Inc. Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/occi/dividend-history"
+        },
+        {
+            "ticker": "OCCIM",
+            "price": "$24.88",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.1640625",
+            "company": "OFS Credit Company, Inc. 7.875% Series F Term Preferred Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/occim/dividend-history"
+        },
+        {
+            "ticker": "OCCIN",
+            "price": "$25.03",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.109375",
+            "company": "OFS Credit Company, Inc. 5.25% Series E Term Preferred Stock Due 2026",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/occin/dividend-history"
+        },
+        {
+            "ticker": "OCSL",
+            "price": "$11.5738",
+            "dividend_frequency": "Unknown",
+            "amount": "0.32",
+            "company": "Oaktree Specialty Lending Corporation Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/ocsl/dividend-history"
+        },
+        {
+            "ticker": "OXLCG",
+            "price": "$24.90",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.496875",
+            "company": "Oxford Lane Capital Corp. 7.95% Notes due 2032",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oxlcg/dividend-history"
+        },
+        {
+            "ticker": "OXLCI",
+            "price": "$25.50",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.546875",
+            "company": "Oxford Lane Capital Corp. 8.75% Notes due 2030",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oxlci/dividend-history"
+        },
+        {
+            "ticker": "OXLCL",
+            "price": "$23.96",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.421875",
+            "company": "Oxford Lane Capital Corp. 6.75% Notes due 2031",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oxlcl/dividend-history"
+        },
+        {
+            "ticker": "PECO",
+            "price": "$40.04",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.115",
+            "company": "Phillips Edison & Company, Inc. Common Stock",
+            "payment_date": "1/05/2027",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/peco/dividend-history"
+        },
+        {
+            "ticker": "QQQX",
+            "price": "$27.06",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.738",
+            "company": "Nuveen NASDAQ 100 Dynamic Overwrite Fund Shares of Beneficial Interest",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/qqqx/dividend-history"
+        },
+        {
+            "ticker": "RRR",
+            "price": "$46.63",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.26",
+            "company": "Red Rock Resorts, Inc. Class A Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/rrr/dividend-history"
+        },
+        {
+            "ticker": "SATA",
+            "price": "$71.30",
+            "dividend_frequency": "Daily",
+            "amount": "0.0502",
+            "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+            "payment_date": "12/16/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+        },
+        {
+            "ticker": "SATS",
+            "price": "$71.20",
+            "dividend_frequency": "Daily",
+            "amount": "0.0569",
+            "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+            "payment_date": "12/16/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+        },
+        {
+            "ticker": "SBCF",
+            "price": "$28.935",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.2",
+            "company": "Seacoast Banking Corporation of Florida Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sbcf/dividend-history"
+        },
+        {
+            "ticker": "SELF",
+            "price": "$4.82",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.0725",
+            "company": "Global Self Storage, Inc. Common Stock",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/self/dividend-history"
+        },
+        {
+            "ticker": "SFNC",
+            "price": "$18.97",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.215",
+            "company": "Simmons First National Corporation Class A Common Stock",
+            "payment_date": "1/04/2027",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sfnc/dividend-history"
+        },
+        {
+            "ticker": "STRC",
+            "price": "$91.23",
+            "dividend_frequency": "Daily",
+            "amount": "0.04",
+            "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+            "payment_date": "12/16/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+        },
+        {
+            "ticker": "STRD",
+            "price": "$59.82",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "2.5",
+            "company": "Strategy Inc 10.00% Series A Perpetual Stride Preferred Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strd/dividend-history"
+        },
+        {
+            "ticker": "STRF",
+            "price": "$89.95",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "2.5",
+            "company": "Strategy Inc 10.00% Series A Perpetual Strife Preferred Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strf/dividend-history"
+        },
+        {
+            "ticker": "STRK",
+            "price": "$57.50",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "2",
+            "company": "Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strk/dividend-history"
+        },
+        {
+            "ticker": "VLY",
+            "price": "$12.30",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.11",
+            "company": "Valley National Bancorp Common Stock",
+            "payment_date": "1/04/2027",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/vly/dividend-history"
+        },
+        {
+            "ticker": "VLYPN",
+            "price": "$25.01",
+            "dividend_frequency": "Unknown",
+            "amount": "0.515625",
+            "company": "Valley National Bancorp 8.250% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series C",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/vlypn/dividend-history"
+        },
+        {
+            "ticker": "VLYPO",
+            "price": "$23.17",
+            "dividend_frequency": "Unknown",
+            "amount": "0.500132",
+            "company": "Valley National Bancorp 5.50% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series B",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/vlypo/dividend-history"
+        },
+        {
+            "ticker": "VLYPP",
+            "price": "$24.19",
+            "dividend_frequency": "Unknown",
+            "amount": "0.517321",
+            "company": "Valley National Bancorp 6.25% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series A",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/vlypp/dividend-history"
+        },
+        {
+            "ticker": "VRSK",
+            "price": "$224.294",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.5",
+            "company": "Verisk Analytics, Inc. Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/15/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/vrsk/dividend-history"
+        },
+        {
+            "ticker": "CHAD",
+            "price": "$9.85",
+            "dividend_frequency": "Daily",
+            "amount": "0.0053",
+            "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+            "payment_date": "12/17/2026",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+        },
+        {
+            "ticker": "CHSCL",
+            "price": "$23.14",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.46875",
+            "company": "CHS Inc Class B Cumulative Redeemable Preferred Stock, Series 4",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chscl/dividend-history"
+        },
+        {
+            "ticker": "CHSCM",
+            "price": "$20.36",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.421875",
+            "company": "CHS Inc Class B Reset Rate Cumulative Redeemable Preferred Stock, Series 3",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chscm/dividend-history"
+        },
+        {
+            "ticker": "CHSCN",
+            "price": "$21.54",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.44375",
+            "company": "CHS Inc Preferred Class B Series 2 Reset Rate",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chscn/dividend-history"
+        },
+        {
+            "ticker": "CHSCO",
+            "price": "$24.27",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.492188",
+            "company": "CHS Inc. Class B Cumulative Redeemable Preferred Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chsco/dividend-history"
+        },
+        {
+            "ticker": "CHSCP",
+            "price": "$25.25",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.5",
+            "company": "CHS Inc. 8% Cumulative Redeemable Preferred Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chscp/dividend-history"
+        },
+        {
+            "ticker": "GWRS",
+            "price": "$6.58",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.02533",
+            "company": "Global Water Resources, Inc. Common Stock",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gwrs/dividend-history"
+        },
+        {
+            "ticker": "HRZN",
+            "price": "$3.162",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.06",
+            "company": "Horizon Technology Finance Corporation Common Stock",
+            "payment_date": "1/15/2027",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/hrzn/dividend-history"
+        },
+        {
+            "ticker": "ISBA",
+            "price": "$35.38",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.29",
+            "company": "Isabella Bank Corporation Common stock",
+            "payment_date": "12/18/2026",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/isba/dividend-history"
+        },
+        {
+            "ticker": "MRTN",
+            "price": "$11.66",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.06",
+            "company": "Marten Transport, Ltd. Common Stock",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/mrtn/dividend-history"
+        },
+        {
+            "ticker": "NRIM",
+            "price": "$20.89",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.17",
+            "company": "Northrim BanCorp Inc Common Stock",
+            "payment_date": "12/24/2026",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/nrim/dividend-history"
+        },
+        {
+            "ticker": "RAND",
+            "price": "$9.095",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.29",
+            "company": "Rand Capital Corporation Common Stock",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/rand/dividend-history"
+        },
+        {
+            "ticker": "RICK",
+            "price": "$26.32",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.08",
+            "company": "RCI Hospitality Holdings, Inc. Common Stock",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/rick/dividend-history"
+        },
+        {
+            "ticker": "SATA",
+            "price": "$71.30",
+            "dividend_frequency": "Daily",
+            "amount": "0.0502",
+            "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+            "payment_date": "12/17/2026",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+        },
+        {
+            "ticker": "SATS",
+            "price": "$71.20",
+            "dividend_frequency": "Daily",
+            "amount": "0.0569",
+            "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+            "payment_date": "12/17/2026",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+        },
+        {
+            "ticker": "STRC",
+            "price": "$91.23",
+            "dividend_frequency": "Daily",
+            "amount": "0.03",
+            "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+            "payment_date": "12/17/2026",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+        },
+        {
+            "ticker": "TROW",
+            "price": "$98.7927",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "1.3",
+            "company": "T. Rowe Price Group, Inc. Common Stock",
+            "payment_date": "12/29/2026",
+            "ex_dividend_date": "12/16/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/trow/dividend-history"
+        },
+        {
+            "ticker": "ASO",
+            "price": "$60.00",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.15",
+            "company": "Academy Sports and Outdoors, Inc. Common Stock",
+            "payment_date": "1/14/2027",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/aso/dividend-history"
+        },
+        {
+            "ticker": "CHAD",
+            "price": "$9.85",
+            "dividend_frequency": "Daily",
+            "amount": "0.0053",
+            "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+            "payment_date": "12/18/2026",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+        },
+        {
+            "ticker": "HERZ",
+            "price": "$13.28",
+            "dividend_frequency": "Unknown",
+            "amount": "0.17",
+            "company": "Herzfeld Credit Income Fund, Inc. Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/herz/dividend-history"
+        },
+        {
+            "ticker": "MEOH",
+            "price": "$60.48",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.185",
+            "company": "Methanex Corporation Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/meoh/dividend-history"
+        },
+        {
+            "ticker": "NDSN",
+            "price": "$320.00",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.94",
+            "company": "Nordson Corporation Common Stock",
+            "payment_date": "1/04/2027",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/ndsn/dividend-history"
+        },
+        {
+            "ticker": "NMFC",
+            "price": "$6.27",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.25",
+            "company": "New Mountain Finance Corporation Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/nmfc/dividend-history"
+        },
+        {
+            "ticker": "OLED",
+            "price": "$72.47",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.5",
+            "company": "Universal Display Corporation Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oled/dividend-history"
+        },
+        {
+            "ticker": "OXLC",
+            "price": "$5.40",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.2",
+            "company": "Oxford Lane Capital Corp. Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oxlc/dividend-history"
+        },
+        {
+            "ticker": "OXLCM",
+            "price": "$24.60",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.171875",
+            "company": "Oxford Lane Capital Corp. Preferred Stock Shares, 8.25% Series 2031",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oxlcm/dividend-history"
+        },
+        {
+            "ticker": "OXLCN",
+            "price": "$24.24",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.1484375",
+            "company": "Oxford Lane Capital Corp. 7.125% Series 2029 Term Preferred Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oxlcn/dividend-history"
+        },
+        {
+            "ticker": "OXLCO",
+            "price": "$23.585",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.125",
+            "company": "Oxford Lane Capital Corp. Preferred Stock Shares, 6.00% Series 2029",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oxlco/dividend-history"
+        },
+        {
+            "ticker": "OXSQ",
+            "price": "$0.73",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.035",
+            "company": "Oxford Square Capital Corp. Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oxsq/dividend-history"
+        },
+        {
+            "ticker": "SATA",
+            "price": "$71.30",
+            "dividend_frequency": "Daily",
+            "amount": "0.0502",
+            "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+            "payment_date": "12/18/2026",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+        },
+        {
+            "ticker": "SATS",
+            "price": "$71.20",
+            "dividend_frequency": "Daily",
+            "amount": "0.0569",
+            "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+            "payment_date": "12/18/2026",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+        },
+        {
+            "ticker": "STRC",
+            "price": "$91.23",
+            "dividend_frequency": "Daily",
+            "amount": "0.03",
+            "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+            "payment_date": "12/18/2026",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+        },
+        {
+            "ticker": "SWBI",
+            "price": "$15.50",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.13",
+            "company": "Smith & Wesson Brands, Inc. Common Stock",
+            "payment_date": "1/04/2027",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/swbi/dividend-history"
+        },
+        {
+            "ticker": "TCPC",
+            "price": "$3.98",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.17",
+            "company": "BlackRock TCP Capital Corp. Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/tcpc/dividend-history"
+        },
+        {
+            "ticker": "UTMD",
+            "price": "$69.57",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.315",
+            "company": "Utah Medical Products, Inc. Common Stock",
+            "payment_date": "1/05/2027",
+            "ex_dividend_date": "12/17/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/utmd/dividend-history"
+        },
+        {
+            "ticker": "BBCP",
+            "price": "$9.32",
+            "dividend_frequency": "Unknown",
+            "amount": "0.13",
+            "company": "Concrete Pumping Holdings, Inc. Common Stock",
+            "payment_date": "1/04/2027",
+            "ex_dividend_date": "12/18/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/bbcp/dividend-history"
+        },
+        {
+            "ticker": "CHAD",
+            "price": "$9.85",
+            "dividend_frequency": "Daily",
+            "amount": "0.0053",
+            "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+            "payment_date": "12/21/2026",
+            "ex_dividend_date": "12/18/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+        },
+        {
+            "ticker": "FDUS",
+            "price": "$18.54",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.54",
+            "company": "Fidus Investment Corporation Common Stock",
+            "payment_date": "12/29/2026",
+            "ex_dividend_date": "12/18/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/fdus/dividend-history"
+        },
+        {
+            "ticker": "GBLI",
+            "price": "$20.01",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.35",
+            "company": "Global Indemnity Group, LLC Class A Common Stock",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/18/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gbli/dividend-history"
+        },
+        {
+            "ticker": "HBAN",
+            "price": "$13.19",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.155",
+            "company": "Huntington Bancshares Incorporated Common Stock",
+            "payment_date": "1/04/2027",
+            "ex_dividend_date": "12/18/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/hban/dividend-history"
+        },
+        {
+            "ticker": "HOFT",
+            "price": "$11.66",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.115",
+            "company": "Hooker Furnishings Corporation Common Stock",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/18/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/hoft/dividend-history"
+        },
+        {
+            "ticker": "MWH",
+            "price": "$26.90",
+            "dividend_frequency": "Unknown",
+            "amount": "1.03",
+            "company": "SOLV Energy, Inc. Class A Common Stock",
+            "payment_date": "12/28/2026",
+            "ex_dividend_date": "12/18/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/mwh/dividend-history"
+        },
+        {
+            "ticker": "OFLX",
+            "price": "$21.70",
+            "dividend_frequency": "Unknown",
+            "amount": "0.34",
+            "company": "Omega Flex, Inc. Common Stock",
+            "payment_date": "1/06/2027",
+            "ex_dividend_date": "12/18/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oflx/dividend-history"
+        },
+        {
+            "ticker": "OFS",
+            "price": "$3.28",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.17",
+            "company": "OFS Capital Corporation Common Stock",
+            "payment_date": "1/07/2027",
+            "ex_dividend_date": "12/18/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/ofs/dividend-history"
+        },
+        {
+            "ticker": "PCAR",
+            "price": "$106.70",
+            "dividend_frequency": "Unknown",
+            "amount": "1.8",
+            "company": "PACCAR Inc. Common Stock",
+            "payment_date": "1/06/2027",
+            "ex_dividend_date": "12/18/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/pcar/dividend-history"
+        },
+        {
+            "ticker": "RBCAA",
+            "price": "$85.00",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.495",
+            "company": "Republic Bancorp, Inc. Class A Common Stock",
+            "payment_date": "1/15/2027",
+            "ex_dividend_date": "12/18/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/rbcaa/dividend-history"
+        },
+        {
+            "ticker": "SATA",
+            "price": "$71.30",
+            "dividend_frequency": "Daily",
+            "amount": "0.0502",
+            "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+            "payment_date": "12/21/2026",
+            "ex_dividend_date": "12/18/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+        },
+        {
+            "ticker": "SATS",
+            "price": "$71.20",
+            "dividend_frequency": "Daily",
+            "amount": "0.0569",
+            "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+            "payment_date": "12/21/2026",
+            "ex_dividend_date": "12/18/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+        },
+        {
+            "ticker": "STRC",
+            "price": "$91.23",
+            "dividend_frequency": "Daily",
+            "amount": "0.09",
+            "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+            "payment_date": "12/21/2026",
+            "ex_dividend_date": "12/18/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+        },
+        {
+            "ticker": "VIRC",
+            "price": "$5.38",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.025",
+            "company": "Virco Manufacturing Corporation Common Stock",
+            "payment_date": "1/08/2027",
+            "ex_dividend_date": "12/18/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/virc/dividend-history"
+        },
+        {
+            "ticker": "BRKR",
+            "price": "$55.9691",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.05",
+            "company": "Bruker Corporation Common Stock",
+            "payment_date": "1/07/2027",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/brkr/dividend-history"
+        },
+        {
+            "ticker": "CHAD",
+            "price": "$9.85",
+            "dividend_frequency": "Daily",
+            "amount": "0.0053",
+            "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+            "payment_date": "12/22/2026",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+        },
+        {
+            "ticker": "CHMG",
+            "price": "$73.35",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.36",
+            "company": "Chemung Financial Corp Common Stock",
+            "payment_date": "1/04/2027",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chmg/dividend-history"
+        },
+        {
+            "ticker": "ESLT",
+            "price": "$762.20",
+            "dividend_frequency": "Unknown",
+            "amount": "1",
+            "company": "Elbit Systems Ltd. Ordinary Shares",
+            "payment_date": "1/04/2027",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/eslt/dividend-history"
+        },
+        {
+            "ticker": "GAIN",
+            "price": "$13.81",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.08",
+            "company": "Gladstone Investment Corporation Business Development Company",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gain/dividend-history"
+        },
+        {
+            "ticker": "GLAD",
+            "price": "$17.40",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.15",
+            "company": "Gladstone Capital Corporation Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/glad/dividend-history"
+        },
+        {
+            "ticker": "GOOD",
+            "price": "$9.00",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.1",
+            "company": "Gladstone Commercial Corporation Real Estate Investment Trust",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/good/dividend-history"
+        },
+        {
+            "ticker": "GOODN",
+            "price": "$20.25",
+            "dividend_frequency": "Unknown",
+            "amount": "0.138021",
+            "company": "Gladstone Commercial Corporation 6.625% Series E Cumulative Redeemable Preferred Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/goodn/dividend-history"
+        },
+        {
+            "ticker": "GOODO",
+            "price": "$18.20",
+            "dividend_frequency": "Unknown",
+            "amount": "0.125",
+            "company": "Gladstone Commercial Corporation 6.00% Series G Cumulative Redeemable Preferred Stock, par value $0.001 per share",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/goodo/dividend-history"
+        },
+        {
+            "ticker": "HLNE",
+            "price": "$77.16",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.6",
+            "company": "Hamilton Lane Incorporated Class A Common Stock",
+            "payment_date": "1/07/2027",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/hlne/dividend-history"
+        },
+        {
+            "ticker": "LAMR",
+            "price": "$155.65",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "2.05",
+            "company": "Lamar Advertising Company Class A Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/lamr/dividend-history"
+        },
+        {
+            "ticker": "LAND",
+            "price": "$6.73",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.0467",
+            "company": "Gladstone Land Corporation Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/land/dividend-history"
+        },
+        {
+            "ticker": "LANDO",
+            "price": "$18.35",
+            "dividend_frequency": "Unknown",
+            "amount": "0.125",
+            "company": "Gladstone Land Corporation 6.00% Series B Cumulative Redeemable Preferred Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/lando/dividend-history"
+        },
+        {
+            "ticker": "LANDP",
+            "price": "$18.25",
+            "dividend_frequency": "Unknown",
+            "amount": "0.125",
+            "company": "Gladstone Land Corporation 6.00% Series C Cumulative Redeemable Preferred Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/landp/dividend-history"
+        },
+        {
+            "ticker": "PWRL",
+            "price": "$9.80",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.0812",
+            "company": "Powerlaw Corp. Common Stock",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/pwrl/dividend-history"
+        },
+        {
+            "ticker": "SATA",
+            "price": "$71.30",
+            "dividend_frequency": "Daily",
+            "amount": "0.0502",
+            "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+            "payment_date": "12/22/2026",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+        },
+        {
+            "ticker": "SATS",
+            "price": "$71.20",
+            "dividend_frequency": "Daily",
+            "amount": "0.0569",
+            "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+            "payment_date": "12/22/2026",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+        },
+        {
+            "ticker": "STRC",
+            "price": "$91.23",
+            "dividend_frequency": "Daily",
+            "amount": "0.03",
+            "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+            "payment_date": "12/22/2026",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+        },
+        {
+            "ticker": "SYBT",
+            "price": "$68.33",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.33",
+            "company": "Stock Yards Bancorp, Inc. Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sybt/dividend-history"
+        },
+        {
+            "ticker": "VGAS",
+            "price": "$1.388",
+            "dividend_frequency": "Unknown",
+            "amount": "0.54",
+            "company": "Verde Clean Fuels, Inc. Class A Common Stock",
+            "payment_date": "12/18/2026",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/vgas/dividend-history"
+        },
+        {
+            "ticker": "WHF",
+            "price": "$8.41",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.25",
+            "company": "WhiteHorse Finance, Inc. Common Stock",
+            "payment_date": "1/06/2027",
+            "ex_dividend_date": "12/21/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/whf/dividend-history"
+        },
+        {
+            "ticker": "BSVN",
+            "price": "$52.57",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.3",
+            "company": "Bank7 Corp. Common stock",
+            "payment_date": "1/06/2027",
+            "ex_dividend_date": "12/22/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/bsvn/dividend-history"
+        },
+        {
+            "ticker": "CHAD",
+            "price": "$9.85",
+            "dividend_frequency": "Daily",
+            "amount": "0.0053",
+            "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+            "payment_date": "12/23/2026",
+            "ex_dividend_date": "12/22/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+        },
+        {
+            "ticker": "GFS",
+            "price": "$35.70",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.12",
+            "company": "GlobalFoundries Inc. Ordinary Shares",
+            "payment_date": "1/14/2027",
+            "ex_dividend_date": "12/22/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gfs/dividend-history"
+        },
+        {
+            "ticker": "GLDI",
+            "price": "$123.90",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.696",
+            "company": "Credit Suisse X-Links Gold Shares Covered Call ETNs due February 2, 2033",
+            "payment_date": "12/29/2026",
+            "ex_dividend_date": "12/22/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gldi/dividend-history"
+        },
+        {
+            "ticker": "GSM",
+            "price": "$2.31",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.015",
+            "company": "Ferroglobe PLC Ordinary Shares",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/22/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gsm/dividend-history"
+        },
+        {
+            "ticker": "QCRH",
+            "price": "$89.18",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.15",
+            "company": "QCR Holdings, Inc. Common Stock",
+            "payment_date": "1/06/2027",
+            "ex_dividend_date": "12/22/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/qcrh/dividend-history"
+        },
+        {
+            "ticker": "SATA",
+            "price": "$71.30",
+            "dividend_frequency": "Daily",
+            "amount": "0.0502",
+            "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+            "payment_date": "12/23/2026",
+            "ex_dividend_date": "12/22/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+        },
+        {
+            "ticker": "SATS",
+            "price": "$71.20",
+            "dividend_frequency": "Daily",
+            "amount": "0.0569",
+            "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+            "payment_date": "12/23/2026",
+            "ex_dividend_date": "12/22/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+        },
+        {
+            "ticker": "SEIC",
+            "price": "$102.70",
+            "dividend_frequency": "2 (Semi-Annual)",
+            "amount": "0.56",
+            "company": "SEI Investments Company Common Stock",
+            "payment_date": "1/11/2027",
+            "ex_dividend_date": "12/22/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/seic/dividend-history"
+        },
+        {
+            "ticker": "SLVO",
+            "price": "$45.80",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "0.5392",
+            "company": "Credit Suisse X-Links Silver Shares Covered Call ETNs due April 21, 2033",
+            "payment_date": "12/29/2026",
+            "ex_dividend_date": "12/22/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/slvo/dividend-history"
+        },
+        {
+            "ticker": "STRC",
+            "price": "$91.23",
+            "dividend_frequency": "Daily",
+            "amount": "0.03",
+            "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+            "payment_date": "12/23/2026",
+            "ex_dividend_date": "12/22/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+        },
+        {
+            "ticker": "USOI",
+            "price": "$39.06",
+            "dividend_frequency": "12 (Monthly)",
+            "amount": "1.4395",
+            "company": "Credit Suisse AG Credit Suisse X-Links Crude Oil Shares Covered Call ETN",
+            "payment_date": "12/29/2026",
+            "ex_dividend_date": "12/22/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/usoi/dividend-history"
+        },
+        {
+            "ticker": "BFC",
+            "price": "$129.38",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.65",
+            "company": "Bank First Corporation Common Stock",
+            "payment_date": "1/06/2027",
+            "ex_dividend_date": "12/23/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/bfc/dividend-history"
+        },
+        {
+            "ticker": "CHAD",
+            "price": "$9.85",
+            "dividend_frequency": "Daily",
+            "amount": "0.0053",
+            "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+            "payment_date": "12/24/2026",
+            "ex_dividend_date": "12/23/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+        },
+        {
+            "ticker": "CINF",
+            "price": "$180.66",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.94",
+            "company": "Cincinnati Financial Corporation Common Stock",
+            "payment_date": "1/15/2027",
+            "ex_dividend_date": "12/23/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/cinf/dividend-history"
+        },
+        {
+            "ticker": "ITRN",
+            "price": "$49.27",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.5",
+            "company": "Ituran Location and Control Ltd. Ordinary Shares",
+            "payment_date": "1/06/2027",
+            "ex_dividend_date": "12/23/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/itrn/dividend-history"
+        },
+        {
+            "ticker": "SATA",
+            "price": "$71.30",
+            "dividend_frequency": "Daily",
+            "amount": "0.0502",
+            "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+            "payment_date": "12/24/2026",
+            "ex_dividend_date": "12/23/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+        },
+        {
+            "ticker": "SATS",
+            "price": "$71.20",
+            "dividend_frequency": "Daily",
+            "amount": "0.0569",
+            "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+            "payment_date": "12/24/2026",
+            "ex_dividend_date": "12/23/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+        },
+        {
+            "ticker": "STRC",
+            "price": "$91.23",
+            "dividend_frequency": "Daily",
+            "amount": "0.04",
+            "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+            "payment_date": "12/24/2026",
+            "ex_dividend_date": "12/23/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+        },
+        {
+            "ticker": "STX",
+            "price": "$495.71",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.76",
+            "company": "Seagate Technology Holdings PLC Ordinary Shares (Ireland)",
+            "payment_date": "1/07/2027",
+            "ex_dividend_date": "12/23/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/stx/dividend-history"
+        },
+        {
+            "ticker": "BANX",
+            "price": "$18.06",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.1",
+            "company": "ArrowMark Financial Corp. Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/24/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/banx/dividend-history"
+        },
+        {
+            "ticker": "CHAD",
+            "price": "$9.85",
+            "dividend_frequency": "Daily",
+            "amount": "0.0053",
+            "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+            "payment_date": "12/28/2026",
+            "ex_dividend_date": "12/24/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+        },
+        {
+            "ticker": "HCKT",
+            "price": "$13.20",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.12",
+            "company": "Hackett Group Inc (The). Common Stock",
+            "payment_date": "1/08/2027",
+            "ex_dividend_date": "12/24/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/hckt/dividend-history"
+        },
+        {
+            "ticker": "IMPPP",
+            "price": "$25.30",
+            "dividend_frequency": "Unknown",
+            "amount": "0.546875",
+            "company": "Imperial Petroleum Inc. 8.75% Series A Cumulative Redeemable Perpetual Preferred Shares",
+            "payment_date": "12/30/2026",
+            "ex_dividend_date": "12/24/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/imppp/dividend-history"
+        },
+        {
+            "ticker": "SATA",
+            "price": "$71.30",
+            "dividend_frequency": "Daily",
+            "amount": "0.0502",
+            "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+            "payment_date": "12/28/2026",
+            "ex_dividend_date": "12/24/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+        },
+        {
+            "ticker": "SATS",
+            "price": "$71.20",
+            "dividend_frequency": "Daily",
+            "amount": "0.0569",
+            "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+            "payment_date": "12/28/2026",
+            "ex_dividend_date": "12/24/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+        },
+        {
+            "ticker": "SHIP",
+            "price": "$16.12",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.4",
+            "company": "Seanergy Maritime Holdings Corp. Common Stock",
+            "payment_date": "1/08/2027",
+            "ex_dividend_date": "12/24/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/ship/dividend-history"
+        },
+        {
+            "ticker": "STRC",
+            "price": "$91.23",
+            "dividend_frequency": "Daily",
+            "amount": "0.12",
+            "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+            "payment_date": "12/28/2026",
+            "ex_dividend_date": "12/24/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+        },
+        {
+            "ticker": "USEA",
+            "price": "$3.38",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.2",
+            "company": "United Maritime Corporation Common Stock",
+            "payment_date": "1/08/2027",
+            "ex_dividend_date": "12/24/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/usea/dividend-history"
+        },
+        {
+            "ticker": "CHAD",
+            "price": "$9.85",
+            "dividend_frequency": "Daily",
+            "amount": "0.0053",
+            "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+            "payment_date": "12/29/2026",
+            "ex_dividend_date": "12/28/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+        },
+        {
+            "ticker": "FGBI",
+            "price": "$9.48",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.01",
+            "company": "First Guaranty Bancshares, Inc. Common Stock",
+            "payment_date": "12/31/2026",
+            "ex_dividend_date": "12/28/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/fgbi/dividend-history"
+        },
+        {
+            "ticker": "FLXS",
+            "price": "$62.94",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.25",
+            "company": "Flexsteel Industries, Inc. Common Stock",
+            "payment_date": "1/07/2027",
+            "ex_dividend_date": "12/28/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/flxs/dividend-history"
+        },
+        {
+            "ticker": "SATA",
+            "price": "$71.30",
+            "dividend_frequency": "Daily",
+            "amount": "0.0502",
+            "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+            "payment_date": "12/29/2026",
+            "ex_dividend_date": "12/28/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+        },
+        {
+            "ticker": "SATS",
+            "price": "$71.20",
+            "dividend_frequency": "Daily",
+            "amount": "0.0569",
+            "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+            "payment_date": "12/29/2026",
+            "ex_dividend_date": "12/28/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+        },
+        {
+            "ticker": "STRC",
+            "price": "$91.23",
+            "dividend_frequency": "Daily",
+            "amount": "0.03",
+            "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+            "payment_date": "12/29/2026",
+            "ex_dividend_date": "12/28/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+        },
+        {
+            "ticker": "TOWN",
+            "price": "$32.52",
+            "dividend_frequency": "4 (Quarterly)",
+            "amount": "0.28",
+            "company": "TowneBank Common Stock",
+            "payment_date": "1/12/2027",
+            "ex_dividend_date": "12/28/2026",
+            "ticker_url": "https://www.nasdaq.com/market-activity/stocks/town/dividend-history"
+        }
+    ],
+    "days": [
+        {
+            "run_date": "2026-12-11",
+            "run_weekday": "Friday",
+            "planned_target_date": "2026-12-15",
+            "target_date": "2026-12-15",
+            "target_weekday": "Tuesday",
+            "dividends": [
+                {
+                    "ticker": "ACGLN",
+                    "price": "$14.58",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.284375",
+                    "company": "Arch Capital Group Ltd. Depositary Shares, each Representing a 1/1,000th Interest in a 4.550% Non-Cumulative Preferred Share, Series G",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/acgln/dividend-history"
+                },
+                {
+                    "ticker": "ACGLO",
+                    "price": "$17.55",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.340625",
+                    "company": "Arch Capital Group Ltd. Depositary Shares Each Representing 1/1,000th Interest in a Share of 5.45% Non-Cumulative Preferred Shares, Series F",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/acglo/dividend-history"
+                },
+                {
+                    "ticker": "ARCC",
+                    "price": "$18.29",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.48",
+                    "company": "Ares Capital Corporation Common Stock",
+                    "payment_date": "12/29/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/arcc/dividend-history"
+                },
+                {
+                    "ticker": "BCIC",
+                    "price": "$5.58",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.09",
+                    "company": "BCP Investment Corporation Common Stock",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/bcic/dividend-history"
+                },
+                {
+                    "ticker": "BPOPM",
+                    "price": "$25.10",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.127604",
+                    "company": "Popular, Inc. Popular Capital Trust II - 6.125% Cumulative Monthly Income Trust Preferred Securities",
+                    "payment_date": "1/04/2027",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/bpopm/dividend-history"
+                },
+                {
+                    "ticker": "CBK",
+                    "price": "$30.56",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.12",
+                    "company": "Commercial Bancgroup, Inc. Common Stock",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/cbk/dividend-history"
+                },
+                {
+                    "ticker": "CHAD",
+                    "price": "$9.85",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0053",
+                    "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+                    "payment_date": "12/16/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+                },
+                {
+                    "ticker": "COFS",
+                    "price": "$32.43",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.3",
+                    "company": "ChoiceOne Financial Services, Inc. Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/cofs/dividend-history"
+                },
+                {
+                    "ticker": "CSWC",
+                    "price": "$23.11",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.2534",
+                    "company": "Capital Southwest Corporation Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/cswc/dividend-history"
+                },
+                {
+                    "ticker": "CTBI",
+                    "price": "$63.11",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.65",
+                    "company": "Community Trust Bancorp, Inc. Common Stock",
+                    "payment_date": "1/04/2027",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/ctbi/dividend-history"
+                },
+                {
+                    "ticker": "DPZ",
+                    "price": "$366.86",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "1.99",
+                    "company": "Domino's Pizza Inc Common Stock",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/dpz/dividend-history"
+                },
+                {
+                    "ticker": "EFSC",
+                    "price": "$54.55",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.36",
+                    "company": "Enterprise Financial Services Corporation Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/efsc/dividend-history"
+                },
+                {
+                    "ticker": "EPSN",
+                    "price": "$5.58",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.0625",
+                    "company": "Epsilon Energy Ltd. Common Share",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/epsn/dividend-history"
+                },
+                {
+                    "ticker": "FISI",
+                    "price": "$36.49",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.32",
+                    "company": "Financial Institutions, Inc. Common Stock",
+                    "payment_date": "1/04/2027",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/fisi/dividend-history"
+                },
+                {
+                    "ticker": "GECC",
+                    "price": "$4.98",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.25",
+                    "company": "Great Elm Capital Corp. Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gecc/dividend-history"
+                },
+                {
+                    "ticker": "GECCG",
+                    "price": "$24.80",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.48975694",
+                    "company": "Great Elm Capital Corp. 7.75% Notes Due 2030",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/geccg/dividend-history"
+                },
+                {
+                    "ticker": "GECCH",
+                    "price": "$24.87",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.51345",
+                    "company": "Great Elm Capital Corp. 8.125% Notes Due 2029",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gecch/dividend-history"
+                },
+                {
+                    "ticker": "GECCI",
+                    "price": "$25.25",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.537153",
+                    "company": "Great Elm Capital Corp. 8.50% NOTES DUE 2029",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gecci/dividend-history"
+                },
+                {
+                    "ticker": "GEGGL",
+                    "price": "$24.91",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.45816",
+                    "company": "Great Elm Group, Inc. 7.25% Notes due 2027",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/geggl/dividend-history"
+                },
+                {
+                    "ticker": "GIII",
+                    "price": "$28.80",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.1",
+                    "company": "G-III Apparel Group, LTD. Common Stock",
+                    "payment_date": "12/29/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/giii/dividend-history"
+                },
+                {
+                    "ticker": "GILD",
+                    "price": "$168.0735",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.82",
+                    "company": "Gilead Sciences, Inc. Common Stock",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gild/dividend-history"
+                },
+                {
+                    "ticker": "HWBK",
+                    "price": "$39.73",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.21",
+                    "company": "Hawthorn Bancshares, Inc. Common Stock",
+                    "payment_date": "1/01/2027",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/hwbk/dividend-history"
+                },
+                {
+                    "ticker": "IPAR",
+                    "price": "$134.54",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.8",
+                    "company": "Interparfums, Inc. Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/ipar/dividend-history"
+                },
+                {
+                    "ticker": "IRDM",
+                    "price": "$45.99",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.16",
+                    "company": "Iridium Communications Inc Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/irdm/dividend-history"
+                },
+                {
+                    "ticker": "JJSF",
+                    "price": "$91.34",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.8",
+                    "company": "J & J Snack Foods Corp. Common Stock",
+                    "payment_date": "1/05/2027",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/jjsf/dividend-history"
+                },
+                {
+                    "ticker": "JRVR",
+                    "price": "$2.61",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.01",
+                    "company": "James River Group Holdings, Inc. Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/jrvr/dividend-history"
+                },
+                {
+                    "ticker": "MBIN",
+                    "price": "$45.27",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.11",
+                    "company": "Merchants Bancorp Common Stock",
+                    "payment_date": "1/04/2027",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/mbin/dividend-history"
+                },
+                {
+                    "ticker": "MBINL",
+                    "price": "$21.84",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.4765",
+                    "company": "Merchants Bancorp Depositary Shares, Each Representing a 1/40thInterest in a Share of 7.25% Fixed Rate Series E Non-CumulativePerpetual Preferred Stock, without par value",
+                    "payment_date": "1/04/2027",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/mbinl/dividend-history"
+                },
+                {
+                    "ticker": "MBINM",
+                    "price": "$24.90",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.5156",
+                    "company": "Merchants Bancorp Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.25% Fixed-Rate Reset Series D Non-Cumulative Perpetual Preferred Stock",
+                    "payment_date": "1/04/2027",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/mbinm/dividend-history"
+                },
+                {
+                    "ticker": "MBINN",
+                    "price": "$17.24",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.375",
+                    "company": "Merchants Bancorp Depositary Shares Preferred Series C",
+                    "payment_date": "1/04/2027",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/mbinn/dividend-history"
+                },
+                {
+                    "ticker": "MBNKO",
+                    "price": "$22.65",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.5625",
+                    "company": "Medallion Bank Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series G, par value $1.00 per share",
+                    "payment_date": "1/04/2027",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/mbnko/dividend-history"
+                },
+                {
+                    "ticker": "MNSBP",
+                    "price": "$22.22",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.46875",
+                    "company": "MainStreet Bancshares, Inc. Depositary Shares",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/mnsbp/dividend-history"
+                },
+                {
+                    "ticker": "MSBIP",
+                    "price": "$24.65",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.4844",
+                    "company": "Midland States Bancorp, Inc. Depositary Shares Each Representing a 1/40th Interest in a Share of 7.750% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series A",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/msbip/dividend-history"
+                },
+                {
+                    "ticker": "NTRSO",
+                    "price": "$16.5825",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.29375",
+                    "company": "Northern Trust Corporation Depositary Shares Each Representing a 1/1,000th Interest in a Share of Series E Non-Cumulative Perpetual Preferred Stock",
+                    "payment_date": "1/01/2027",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/ntrso/dividend-history"
+                },
+                {
+                    "ticker": "OCCI",
+                    "price": "$1.53",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.05",
+                    "company": "OFS Credit Company, Inc. Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/occi/dividend-history"
+                },
+                {
+                    "ticker": "OCCIM",
+                    "price": "$24.88",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.1640625",
+                    "company": "OFS Credit Company, Inc. 7.875% Series F Term Preferred Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/occim/dividend-history"
+                },
+                {
+                    "ticker": "OCCIN",
+                    "price": "$25.03",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.109375",
+                    "company": "OFS Credit Company, Inc. 5.25% Series E Term Preferred Stock Due 2026",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/occin/dividend-history"
+                },
+                {
+                    "ticker": "OCSL",
+                    "price": "$11.5738",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.32",
+                    "company": "Oaktree Specialty Lending Corporation Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/ocsl/dividend-history"
+                },
+                {
+                    "ticker": "OXLCG",
+                    "price": "$24.90",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.496875",
+                    "company": "Oxford Lane Capital Corp. 7.95% Notes due 2032",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oxlcg/dividend-history"
+                },
+                {
+                    "ticker": "OXLCI",
+                    "price": "$25.50",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.546875",
+                    "company": "Oxford Lane Capital Corp. 8.75% Notes due 2030",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oxlci/dividend-history"
+                },
+                {
+                    "ticker": "OXLCL",
+                    "price": "$23.96",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.421875",
+                    "company": "Oxford Lane Capital Corp. 6.75% Notes due 2031",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oxlcl/dividend-history"
+                },
+                {
+                    "ticker": "PECO",
+                    "price": "$40.04",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.115",
+                    "company": "Phillips Edison & Company, Inc. Common Stock",
+                    "payment_date": "1/05/2027",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/peco/dividend-history"
+                },
+                {
+                    "ticker": "QQQX",
+                    "price": "$27.06",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.738",
+                    "company": "Nuveen NASDAQ 100 Dynamic Overwrite Fund Shares of Beneficial Interest",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/qqqx/dividend-history"
+                },
+                {
+                    "ticker": "RRR",
+                    "price": "$46.63",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.26",
+                    "company": "Red Rock Resorts, Inc. Class A Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/rrr/dividend-history"
+                },
+                {
+                    "ticker": "SATA",
+                    "price": "$71.30",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0502",
+                    "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+                    "payment_date": "12/16/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+                },
+                {
+                    "ticker": "SATS",
+                    "price": "$71.20",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0569",
+                    "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+                    "payment_date": "12/16/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+                },
+                {
+                    "ticker": "SBCF",
+                    "price": "$28.935",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.2",
+                    "company": "Seacoast Banking Corporation of Florida Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sbcf/dividend-history"
+                },
+                {
+                    "ticker": "SELF",
+                    "price": "$4.82",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.0725",
+                    "company": "Global Self Storage, Inc. Common Stock",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/self/dividend-history"
+                },
+                {
+                    "ticker": "SFNC",
+                    "price": "$18.97",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.215",
+                    "company": "Simmons First National Corporation Class A Common Stock",
+                    "payment_date": "1/04/2027",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sfnc/dividend-history"
+                },
+                {
+                    "ticker": "STRC",
+                    "price": "$91.23",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.04",
+                    "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+                    "payment_date": "12/16/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+                },
+                {
+                    "ticker": "STRD",
+                    "price": "$59.82",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "2.5",
+                    "company": "Strategy Inc 10.00% Series A Perpetual Stride Preferred Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strd/dividend-history"
+                },
+                {
+                    "ticker": "STRF",
+                    "price": "$89.95",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "2.5",
+                    "company": "Strategy Inc 10.00% Series A Perpetual Strife Preferred Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strf/dividend-history"
+                },
+                {
+                    "ticker": "STRK",
+                    "price": "$57.50",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "2",
+                    "company": "Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strk/dividend-history"
+                },
+                {
+                    "ticker": "VLY",
+                    "price": "$12.30",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.11",
+                    "company": "Valley National Bancorp Common Stock",
+                    "payment_date": "1/04/2027",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/vly/dividend-history"
+                },
+                {
+                    "ticker": "VLYPN",
+                    "price": "$25.01",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.515625",
+                    "company": "Valley National Bancorp 8.250% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series C",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/vlypn/dividend-history"
+                },
+                {
+                    "ticker": "VLYPO",
+                    "price": "$23.17",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.500132",
+                    "company": "Valley National Bancorp 5.50% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series B",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/vlypo/dividend-history"
+                },
+                {
+                    "ticker": "VLYPP",
+                    "price": "$24.19",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.517321",
+                    "company": "Valley National Bancorp 6.25% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series A",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/vlypp/dividend-history"
+                },
+                {
+                    "ticker": "VRSK",
+                    "price": "$224.294",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.5",
+                    "company": "Verisk Analytics, Inc. Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/15/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/vrsk/dividend-history"
+                }
+            ]
+        },
+        {
+            "run_date": "2026-12-14",
+            "run_weekday": "Monday",
+            "planned_target_date": "2026-12-16",
+            "target_date": "2026-12-16",
+            "target_weekday": "Wednesday",
+            "dividends": [
+                {
+                    "ticker": "CHAD",
+                    "price": "$9.85",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0053",
+                    "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+                    "payment_date": "12/17/2026",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+                },
+                {
+                    "ticker": "CHSCL",
+                    "price": "$23.14",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.46875",
+                    "company": "CHS Inc Class B Cumulative Redeemable Preferred Stock, Series 4",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chscl/dividend-history"
+                },
+                {
+                    "ticker": "CHSCM",
+                    "price": "$20.36",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.421875",
+                    "company": "CHS Inc Class B Reset Rate Cumulative Redeemable Preferred Stock, Series 3",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chscm/dividend-history"
+                },
+                {
+                    "ticker": "CHSCN",
+                    "price": "$21.54",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.44375",
+                    "company": "CHS Inc Preferred Class B Series 2 Reset Rate",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chscn/dividend-history"
+                },
+                {
+                    "ticker": "CHSCO",
+                    "price": "$24.27",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.492188",
+                    "company": "CHS Inc. Class B Cumulative Redeemable Preferred Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chsco/dividend-history"
+                },
+                {
+                    "ticker": "CHSCP",
+                    "price": "$25.25",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.5",
+                    "company": "CHS Inc. 8% Cumulative Redeemable Preferred Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chscp/dividend-history"
+                },
+                {
+                    "ticker": "GWRS",
+                    "price": "$6.58",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.02533",
+                    "company": "Global Water Resources, Inc. Common Stock",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gwrs/dividend-history"
+                },
+                {
+                    "ticker": "HRZN",
+                    "price": "$3.162",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.06",
+                    "company": "Horizon Technology Finance Corporation Common Stock",
+                    "payment_date": "1/15/2027",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/hrzn/dividend-history"
+                },
+                {
+                    "ticker": "ISBA",
+                    "price": "$35.38",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.29",
+                    "company": "Isabella Bank Corporation Common stock",
+                    "payment_date": "12/18/2026",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/isba/dividend-history"
+                },
+                {
+                    "ticker": "MRTN",
+                    "price": "$11.66",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.06",
+                    "company": "Marten Transport, Ltd. Common Stock",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/mrtn/dividend-history"
+                },
+                {
+                    "ticker": "NRIM",
+                    "price": "$20.89",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.17",
+                    "company": "Northrim BanCorp Inc Common Stock",
+                    "payment_date": "12/24/2026",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/nrim/dividend-history"
+                },
+                {
+                    "ticker": "RAND",
+                    "price": "$9.095",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.29",
+                    "company": "Rand Capital Corporation Common Stock",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/rand/dividend-history"
+                },
+                {
+                    "ticker": "RICK",
+                    "price": "$26.32",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.08",
+                    "company": "RCI Hospitality Holdings, Inc. Common Stock",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/rick/dividend-history"
+                },
+                {
+                    "ticker": "SATA",
+                    "price": "$71.30",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0502",
+                    "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+                    "payment_date": "12/17/2026",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+                },
+                {
+                    "ticker": "SATS",
+                    "price": "$71.20",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0569",
+                    "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+                    "payment_date": "12/17/2026",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+                },
+                {
+                    "ticker": "STRC",
+                    "price": "$91.23",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.03",
+                    "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+                    "payment_date": "12/17/2026",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+                },
+                {
+                    "ticker": "TROW",
+                    "price": "$98.7927",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "1.3",
+                    "company": "T. Rowe Price Group, Inc. Common Stock",
+                    "payment_date": "12/29/2026",
+                    "ex_dividend_date": "12/16/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/trow/dividend-history"
+                }
+            ]
+        },
+        {
+            "run_date": "2026-12-15",
+            "run_weekday": "Tuesday",
+            "planned_target_date": "2026-12-17",
+            "target_date": "2026-12-17",
+            "target_weekday": "Thursday",
+            "dividends": [
+                {
+                    "ticker": "ASO",
+                    "price": "$60.00",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.15",
+                    "company": "Academy Sports and Outdoors, Inc. Common Stock",
+                    "payment_date": "1/14/2027",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/aso/dividend-history"
+                },
+                {
+                    "ticker": "CHAD",
+                    "price": "$9.85",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0053",
+                    "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+                    "payment_date": "12/18/2026",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+                },
+                {
+                    "ticker": "HERZ",
+                    "price": "$13.28",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.17",
+                    "company": "Herzfeld Credit Income Fund, Inc. Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/herz/dividend-history"
+                },
+                {
+                    "ticker": "MEOH",
+                    "price": "$60.48",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.185",
+                    "company": "Methanex Corporation Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/meoh/dividend-history"
+                },
+                {
+                    "ticker": "NDSN",
+                    "price": "$320.00",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.94",
+                    "company": "Nordson Corporation Common Stock",
+                    "payment_date": "1/04/2027",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/ndsn/dividend-history"
+                },
+                {
+                    "ticker": "NMFC",
+                    "price": "$6.27",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.25",
+                    "company": "New Mountain Finance Corporation Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/nmfc/dividend-history"
+                },
+                {
+                    "ticker": "OLED",
+                    "price": "$72.47",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.5",
+                    "company": "Universal Display Corporation Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oled/dividend-history"
+                },
+                {
+                    "ticker": "OXLC",
+                    "price": "$5.40",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.2",
+                    "company": "Oxford Lane Capital Corp. Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oxlc/dividend-history"
+                },
+                {
+                    "ticker": "OXLCM",
+                    "price": "$24.60",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.171875",
+                    "company": "Oxford Lane Capital Corp. Preferred Stock Shares, 8.25% Series 2031",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oxlcm/dividend-history"
+                },
+                {
+                    "ticker": "OXLCN",
+                    "price": "$24.24",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.1484375",
+                    "company": "Oxford Lane Capital Corp. 7.125% Series 2029 Term Preferred Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oxlcn/dividend-history"
+                },
+                {
+                    "ticker": "OXLCO",
+                    "price": "$23.585",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.125",
+                    "company": "Oxford Lane Capital Corp. Preferred Stock Shares, 6.00% Series 2029",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oxlco/dividend-history"
+                },
+                {
+                    "ticker": "OXSQ",
+                    "price": "$0.73",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.035",
+                    "company": "Oxford Square Capital Corp. Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oxsq/dividend-history"
+                },
+                {
+                    "ticker": "SATA",
+                    "price": "$71.30",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0502",
+                    "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+                    "payment_date": "12/18/2026",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+                },
+                {
+                    "ticker": "SATS",
+                    "price": "$71.20",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0569",
+                    "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+                    "payment_date": "12/18/2026",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+                },
+                {
+                    "ticker": "STRC",
+                    "price": "$91.23",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.03",
+                    "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+                    "payment_date": "12/18/2026",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+                },
+                {
+                    "ticker": "SWBI",
+                    "price": "$15.50",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.13",
+                    "company": "Smith & Wesson Brands, Inc. Common Stock",
+                    "payment_date": "1/04/2027",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/swbi/dividend-history"
+                },
+                {
+                    "ticker": "TCPC",
+                    "price": "$3.98",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.17",
+                    "company": "BlackRock TCP Capital Corp. Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/tcpc/dividend-history"
+                },
+                {
+                    "ticker": "UTMD",
+                    "price": "$69.57",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.315",
+                    "company": "Utah Medical Products, Inc. Common Stock",
+                    "payment_date": "1/05/2027",
+                    "ex_dividend_date": "12/17/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/utmd/dividend-history"
+                }
+            ]
+        },
+        {
+            "run_date": "2026-12-16",
+            "run_weekday": "Wednesday",
+            "planned_target_date": "2026-12-18",
+            "target_date": "2026-12-18",
+            "target_weekday": "Friday",
+            "dividends": [
+                {
+                    "ticker": "BBCP",
+                    "price": "$9.32",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.13",
+                    "company": "Concrete Pumping Holdings, Inc. Common Stock",
+                    "payment_date": "1/04/2027",
+                    "ex_dividend_date": "12/18/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/bbcp/dividend-history"
+                },
+                {
+                    "ticker": "CHAD",
+                    "price": "$9.85",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0053",
+                    "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+                    "payment_date": "12/21/2026",
+                    "ex_dividend_date": "12/18/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+                },
+                {
+                    "ticker": "FDUS",
+                    "price": "$18.54",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.54",
+                    "company": "Fidus Investment Corporation Common Stock",
+                    "payment_date": "12/29/2026",
+                    "ex_dividend_date": "12/18/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/fdus/dividend-history"
+                },
+                {
+                    "ticker": "GBLI",
+                    "price": "$20.01",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.35",
+                    "company": "Global Indemnity Group, LLC Class A Common Stock",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/18/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gbli/dividend-history"
+                },
+                {
+                    "ticker": "HBAN",
+                    "price": "$13.19",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.155",
+                    "company": "Huntington Bancshares Incorporated Common Stock",
+                    "payment_date": "1/04/2027",
+                    "ex_dividend_date": "12/18/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/hban/dividend-history"
+                },
+                {
+                    "ticker": "HOFT",
+                    "price": "$11.66",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.115",
+                    "company": "Hooker Furnishings Corporation Common Stock",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/18/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/hoft/dividend-history"
+                },
+                {
+                    "ticker": "MWH",
+                    "price": "$26.90",
+                    "dividend_frequency": "Unknown",
+                    "amount": "1.03",
+                    "company": "SOLV Energy, Inc. Class A Common Stock",
+                    "payment_date": "12/28/2026",
+                    "ex_dividend_date": "12/18/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/mwh/dividend-history"
+                },
+                {
+                    "ticker": "OFLX",
+                    "price": "$21.70",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.34",
+                    "company": "Omega Flex, Inc. Common Stock",
+                    "payment_date": "1/06/2027",
+                    "ex_dividend_date": "12/18/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/oflx/dividend-history"
+                },
+                {
+                    "ticker": "OFS",
+                    "price": "$3.28",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.17",
+                    "company": "OFS Capital Corporation Common Stock",
+                    "payment_date": "1/07/2027",
+                    "ex_dividend_date": "12/18/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/ofs/dividend-history"
+                },
+                {
+                    "ticker": "PCAR",
+                    "price": "$106.70",
+                    "dividend_frequency": "Unknown",
+                    "amount": "1.8",
+                    "company": "PACCAR Inc. Common Stock",
+                    "payment_date": "1/06/2027",
+                    "ex_dividend_date": "12/18/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/pcar/dividend-history"
+                },
+                {
+                    "ticker": "RBCAA",
+                    "price": "$85.00",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.495",
+                    "company": "Republic Bancorp, Inc. Class A Common Stock",
+                    "payment_date": "1/15/2027",
+                    "ex_dividend_date": "12/18/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/rbcaa/dividend-history"
+                },
+                {
+                    "ticker": "SATA",
+                    "price": "$71.30",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0502",
+                    "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+                    "payment_date": "12/21/2026",
+                    "ex_dividend_date": "12/18/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+                },
+                {
+                    "ticker": "SATS",
+                    "price": "$71.20",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0569",
+                    "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+                    "payment_date": "12/21/2026",
+                    "ex_dividend_date": "12/18/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+                },
+                {
+                    "ticker": "STRC",
+                    "price": "$91.23",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.09",
+                    "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+                    "payment_date": "12/21/2026",
+                    "ex_dividend_date": "12/18/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+                },
+                {
+                    "ticker": "VIRC",
+                    "price": "$5.38",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.025",
+                    "company": "Virco Manufacturing Corporation Common Stock",
+                    "payment_date": "1/08/2027",
+                    "ex_dividend_date": "12/18/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/virc/dividend-history"
+                }
+            ]
+        },
+        {
+            "run_date": "2026-12-17",
+            "run_weekday": "Thursday",
+            "planned_target_date": "2026-12-21",
+            "target_date": "2026-12-21",
+            "target_weekday": "Monday",
+            "dividends": [
+                {
+                    "ticker": "BRKR",
+                    "price": "$55.9691",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.05",
+                    "company": "Bruker Corporation Common Stock",
+                    "payment_date": "1/07/2027",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/brkr/dividend-history"
+                },
+                {
+                    "ticker": "CHAD",
+                    "price": "$9.85",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0053",
+                    "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+                    "payment_date": "12/22/2026",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+                },
+                {
+                    "ticker": "CHMG",
+                    "price": "$73.35",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.36",
+                    "company": "Chemung Financial Corp Common Stock",
+                    "payment_date": "1/04/2027",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chmg/dividend-history"
+                },
+                {
+                    "ticker": "ESLT",
+                    "price": "$762.20",
+                    "dividend_frequency": "Unknown",
+                    "amount": "1",
+                    "company": "Elbit Systems Ltd. Ordinary Shares",
+                    "payment_date": "1/04/2027",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/eslt/dividend-history"
+                },
+                {
+                    "ticker": "GAIN",
+                    "price": "$13.81",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.08",
+                    "company": "Gladstone Investment Corporation Business Development Company",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gain/dividend-history"
+                },
+                {
+                    "ticker": "GLAD",
+                    "price": "$17.40",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.15",
+                    "company": "Gladstone Capital Corporation Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/glad/dividend-history"
+                },
+                {
+                    "ticker": "GOOD",
+                    "price": "$9.00",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.1",
+                    "company": "Gladstone Commercial Corporation Real Estate Investment Trust",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/good/dividend-history"
+                },
+                {
+                    "ticker": "GOODN",
+                    "price": "$20.25",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.138021",
+                    "company": "Gladstone Commercial Corporation 6.625% Series E Cumulative Redeemable Preferred Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/goodn/dividend-history"
+                },
+                {
+                    "ticker": "GOODO",
+                    "price": "$18.20",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.125",
+                    "company": "Gladstone Commercial Corporation 6.00% Series G Cumulative Redeemable Preferred Stock, par value $0.001 per share",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/goodo/dividend-history"
+                },
+                {
+                    "ticker": "HLNE",
+                    "price": "$77.16",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.6",
+                    "company": "Hamilton Lane Incorporated Class A Common Stock",
+                    "payment_date": "1/07/2027",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/hlne/dividend-history"
+                },
+                {
+                    "ticker": "LAMR",
+                    "price": "$155.65",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "2.05",
+                    "company": "Lamar Advertising Company Class A Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/lamr/dividend-history"
+                },
+                {
+                    "ticker": "LAND",
+                    "price": "$6.73",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.0467",
+                    "company": "Gladstone Land Corporation Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/land/dividend-history"
+                },
+                {
+                    "ticker": "LANDO",
+                    "price": "$18.35",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.125",
+                    "company": "Gladstone Land Corporation 6.00% Series B Cumulative Redeemable Preferred Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/lando/dividend-history"
+                },
+                {
+                    "ticker": "LANDP",
+                    "price": "$18.25",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.125",
+                    "company": "Gladstone Land Corporation 6.00% Series C Cumulative Redeemable Preferred Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/landp/dividend-history"
+                },
+                {
+                    "ticker": "PWRL",
+                    "price": "$9.80",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.0812",
+                    "company": "Powerlaw Corp. Common Stock",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/pwrl/dividend-history"
+                },
+                {
+                    "ticker": "SATA",
+                    "price": "$71.30",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0502",
+                    "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+                    "payment_date": "12/22/2026",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+                },
+                {
+                    "ticker": "SATS",
+                    "price": "$71.20",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0569",
+                    "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+                    "payment_date": "12/22/2026",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+                },
+                {
+                    "ticker": "STRC",
+                    "price": "$91.23",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.03",
+                    "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+                    "payment_date": "12/22/2026",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+                },
+                {
+                    "ticker": "SYBT",
+                    "price": "$68.33",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.33",
+                    "company": "Stock Yards Bancorp, Inc. Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sybt/dividend-history"
+                },
+                {
+                    "ticker": "VGAS",
+                    "price": "$1.388",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.54",
+                    "company": "Verde Clean Fuels, Inc. Class A Common Stock",
+                    "payment_date": "12/18/2026",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/vgas/dividend-history"
+                },
+                {
+                    "ticker": "WHF",
+                    "price": "$8.41",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.25",
+                    "company": "WhiteHorse Finance, Inc. Common Stock",
+                    "payment_date": "1/06/2027",
+                    "ex_dividend_date": "12/21/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/whf/dividend-history"
+                }
+            ]
+        },
+        {
+            "run_date": "2026-12-18",
+            "run_weekday": "Friday",
+            "planned_target_date": "2026-12-22",
+            "target_date": "2026-12-22",
+            "target_weekday": "Tuesday",
+            "dividends": [
+                {
+                    "ticker": "BSVN",
+                    "price": "$52.57",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.3",
+                    "company": "Bank7 Corp. Common stock",
+                    "payment_date": "1/06/2027",
+                    "ex_dividend_date": "12/22/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/bsvn/dividend-history"
+                },
+                {
+                    "ticker": "CHAD",
+                    "price": "$9.85",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0053",
+                    "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+                    "payment_date": "12/23/2026",
+                    "ex_dividend_date": "12/22/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+                },
+                {
+                    "ticker": "GFS",
+                    "price": "$35.70",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.12",
+                    "company": "GlobalFoundries Inc. Ordinary Shares",
+                    "payment_date": "1/14/2027",
+                    "ex_dividend_date": "12/22/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gfs/dividend-history"
+                },
+                {
+                    "ticker": "GLDI",
+                    "price": "$123.90",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.696",
+                    "company": "Credit Suisse X-Links Gold Shares Covered Call ETNs due February 2, 2033",
+                    "payment_date": "12/29/2026",
+                    "ex_dividend_date": "12/22/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gldi/dividend-history"
+                },
+                {
+                    "ticker": "GSM",
+                    "price": "$2.31",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.015",
+                    "company": "Ferroglobe PLC Ordinary Shares",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/22/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/gsm/dividend-history"
+                },
+                {
+                    "ticker": "QCRH",
+                    "price": "$89.18",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.15",
+                    "company": "QCR Holdings, Inc. Common Stock",
+                    "payment_date": "1/06/2027",
+                    "ex_dividend_date": "12/22/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/qcrh/dividend-history"
+                },
+                {
+                    "ticker": "SATA",
+                    "price": "$71.30",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0502",
+                    "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+                    "payment_date": "12/23/2026",
+                    "ex_dividend_date": "12/22/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+                },
+                {
+                    "ticker": "SATS",
+                    "price": "$71.20",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0569",
+                    "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+                    "payment_date": "12/23/2026",
+                    "ex_dividend_date": "12/22/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+                },
+                {
+                    "ticker": "SEIC",
+                    "price": "$102.70",
+                    "dividend_frequency": "2 (Semi-Annual)",
+                    "amount": "0.56",
+                    "company": "SEI Investments Company Common Stock",
+                    "payment_date": "1/11/2027",
+                    "ex_dividend_date": "12/22/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/seic/dividend-history"
+                },
+                {
+                    "ticker": "SLVO",
+                    "price": "$45.80",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "0.5392",
+                    "company": "Credit Suisse X-Links Silver Shares Covered Call ETNs due April 21, 2033",
+                    "payment_date": "12/29/2026",
+                    "ex_dividend_date": "12/22/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/slvo/dividend-history"
+                },
+                {
+                    "ticker": "STRC",
+                    "price": "$91.23",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.03",
+                    "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+                    "payment_date": "12/23/2026",
+                    "ex_dividend_date": "12/22/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+                },
+                {
+                    "ticker": "USOI",
+                    "price": "$39.06",
+                    "dividend_frequency": "12 (Monthly)",
+                    "amount": "1.4395",
+                    "company": "Credit Suisse AG Credit Suisse X-Links Crude Oil Shares Covered Call ETN",
+                    "payment_date": "12/29/2026",
+                    "ex_dividend_date": "12/22/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/usoi/dividend-history"
+                }
+            ]
+        },
+        {
+            "run_date": "2026-12-21",
+            "run_weekday": "Monday",
+            "planned_target_date": "2026-12-23",
+            "target_date": "2026-12-23",
+            "target_weekday": "Wednesday",
+            "dividends": [
+                {
+                    "ticker": "BFC",
+                    "price": "$129.38",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.65",
+                    "company": "Bank First Corporation Common Stock",
+                    "payment_date": "1/06/2027",
+                    "ex_dividend_date": "12/23/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/bfc/dividend-history"
+                },
+                {
+                    "ticker": "CHAD",
+                    "price": "$9.85",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0053",
+                    "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+                    "payment_date": "12/24/2026",
+                    "ex_dividend_date": "12/23/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+                },
+                {
+                    "ticker": "CINF",
+                    "price": "$180.66",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.94",
+                    "company": "Cincinnati Financial Corporation Common Stock",
+                    "payment_date": "1/15/2027",
+                    "ex_dividend_date": "12/23/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/cinf/dividend-history"
+                },
+                {
+                    "ticker": "ITRN",
+                    "price": "$49.27",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.5",
+                    "company": "Ituran Location and Control Ltd. Ordinary Shares",
+                    "payment_date": "1/06/2027",
+                    "ex_dividend_date": "12/23/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/itrn/dividend-history"
+                },
+                {
+                    "ticker": "SATA",
+                    "price": "$71.30",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0502",
+                    "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+                    "payment_date": "12/24/2026",
+                    "ex_dividend_date": "12/23/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+                },
+                {
+                    "ticker": "SATS",
+                    "price": "$71.20",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0569",
+                    "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+                    "payment_date": "12/24/2026",
+                    "ex_dividend_date": "12/23/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+                },
+                {
+                    "ticker": "STRC",
+                    "price": "$91.23",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.04",
+                    "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+                    "payment_date": "12/24/2026",
+                    "ex_dividend_date": "12/23/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+                },
+                {
+                    "ticker": "STX",
+                    "price": "$495.71",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.76",
+                    "company": "Seagate Technology Holdings PLC Ordinary Shares (Ireland)",
+                    "payment_date": "1/07/2027",
+                    "ex_dividend_date": "12/23/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/stx/dividend-history"
+                }
+            ]
+        },
+        {
+            "run_date": "2026-12-22",
+            "run_weekday": "Tuesday",
+            "planned_target_date": "2026-12-24",
+            "target_date": "2026-12-24",
+            "target_weekday": "Thursday",
+            "dividends": [
+                {
+                    "ticker": "BANX",
+                    "price": "$18.06",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.1",
+                    "company": "ArrowMark Financial Corp. Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/24/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/banx/dividend-history"
+                },
+                {
+                    "ticker": "CHAD",
+                    "price": "$9.85",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0053",
+                    "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+                    "payment_date": "12/28/2026",
+                    "ex_dividend_date": "12/24/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+                },
+                {
+                    "ticker": "HCKT",
+                    "price": "$13.20",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.12",
+                    "company": "Hackett Group Inc (The). Common Stock",
+                    "payment_date": "1/08/2027",
+                    "ex_dividend_date": "12/24/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/hckt/dividend-history"
+                },
+                {
+                    "ticker": "IMPPP",
+                    "price": "$25.30",
+                    "dividend_frequency": "Unknown",
+                    "amount": "0.546875",
+                    "company": "Imperial Petroleum Inc. 8.75% Series A Cumulative Redeemable Perpetual Preferred Shares",
+                    "payment_date": "12/30/2026",
+                    "ex_dividend_date": "12/24/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/imppp/dividend-history"
+                },
+                {
+                    "ticker": "SATA",
+                    "price": "$71.30",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0502",
+                    "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+                    "payment_date": "12/28/2026",
+                    "ex_dividend_date": "12/24/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+                },
+                {
+                    "ticker": "SATS",
+                    "price": "$71.20",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0569",
+                    "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+                    "payment_date": "12/28/2026",
+                    "ex_dividend_date": "12/24/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+                },
+                {
+                    "ticker": "SHIP",
+                    "price": "$16.12",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.4",
+                    "company": "Seanergy Maritime Holdings Corp. Common Stock",
+                    "payment_date": "1/08/2027",
+                    "ex_dividend_date": "12/24/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/ship/dividend-history"
+                },
+                {
+                    "ticker": "STRC",
+                    "price": "$91.23",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.12",
+                    "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+                    "payment_date": "12/28/2026",
+                    "ex_dividend_date": "12/24/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+                },
+                {
+                    "ticker": "USEA",
+                    "price": "$3.38",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.2",
+                    "company": "United Maritime Corporation Common Stock",
+                    "payment_date": "1/08/2027",
+                    "ex_dividend_date": "12/24/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/usea/dividend-history"
+                }
+            ]
+        },
+        {
+            "run_date": "2026-12-23",
+            "run_weekday": "Wednesday",
+            "planned_target_date": "2026-12-25",
+            "target_date": "2026-12-28",
+            "target_weekday": "Monday",
+            "dividends": [
+                {
+                    "ticker": "CHAD",
+                    "price": "$9.85",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0053",
+                    "company": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+                    "payment_date": "12/29/2026",
+                    "ex_dividend_date": "12/28/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/chad/dividend-history"
+                },
+                {
+                    "ticker": "FGBI",
+                    "price": "$9.48",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.01",
+                    "company": "First Guaranty Bancshares, Inc. Common Stock",
+                    "payment_date": "12/31/2026",
+                    "ex_dividend_date": "12/28/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/fgbi/dividend-history"
+                },
+                {
+                    "ticker": "FLXS",
+                    "price": "$62.94",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.25",
+                    "company": "Flexsteel Industries, Inc. Common Stock",
+                    "payment_date": "1/07/2027",
+                    "ex_dividend_date": "12/28/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/flxs/dividend-history"
+                },
+                {
+                    "ticker": "SATA",
+                    "price": "$71.30",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0502",
+                    "company": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+                    "payment_date": "12/29/2026",
+                    "ex_dividend_date": "12/28/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sata/dividend-history"
+                },
+                {
+                    "ticker": "SATS",
+                    "price": "$71.20",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.0569",
+                    "company": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+                    "payment_date": "12/29/2026",
+                    "ex_dividend_date": "12/28/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/sats/dividend-history"
+                },
+                {
+                    "ticker": "STRC",
+                    "price": "$91.23",
+                    "dividend_frequency": "Daily",
+                    "amount": "0.03",
+                    "company": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+                    "payment_date": "12/29/2026",
+                    "ex_dividend_date": "12/28/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
+                },
+                {
+                    "ticker": "TOWN",
+                    "price": "$32.52",
+                    "dividend_frequency": "4 (Quarterly)",
+                    "amount": "0.28",
+                    "company": "TowneBank Common Stock",
+                    "payment_date": "1/12/2027",
+                    "ex_dividend_date": "12/28/2026",
+                    "ticker_url": "https://www.nasdaq.com/market-activity/stocks/town/dividend-history"
+                }
+            ]
+        }
+    ]
+}
